@@ -326,7 +326,9 @@ form .btn{grid-column:1/-1;justify-content:center;background:var(--mark);color:#
 @media (max-width:940px){.res-grid{grid-template-columns:1fr}}
 
 
-.others{grid-template-columns:auto minmax(0,560px) !important}
+.others{grid-template-columns:auto 1fr !important;align-items:center}
+.others .mini{grid-template-columns:320px 1fr;align-items:center;gap:24px}
+@media (max-width:700px){.others .mini{grid-template-columns:1fr}}
 @media (max-width:860px){.ba{grid-template-columns:1fr;gap:24px;margin-top:64px}.others{grid-template-columns:1fr !important}}
 
 .headshot{margin:0;position:relative}
@@ -373,6 +375,9 @@ form .btn{grid-column:1/-1;justify-content:center;background:var(--mark);color:#
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .deco-blob{opacity:.1 !important}}
 :root[data-theme="dark"] .deco-blob{opacity:.1 !important}
 
+.case-line{margin-top:14px;color:var(--soft);font-size:18px;max-width:46ch}
+.ba-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.ba-list li{padding:7px 13px;border-radius:999px;background:var(--go-bg);color:var(--ink);font-size:15px;font-weight:700}
 /* audience switching */
 body[data-aud="d"] .r-only, body[data-aud="r"] .d-only{display:none !important}
 
@@ -491,7 +496,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       <h1 id="h1" style="margin-top:18px">
         More customers.<br><span class="hl hl-a">Zero</span> website headaches.
       </h1>
-      <p class="lede">A website built to turn visitors into calls, bookings and enquiries, kept current by one person who updates it whenever you ask. Edits are always included, and I never bill by the hour.</p>
+      <p class="lede">Websites that turn visitors into calls and bookings, with unlimited edits and no hourly billing.</p>
       <div class="ctas">
         <a class="btn btn-solid" href="#review">Get my free website review <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn btn-line" href="#calc">See what it’s worth to you</a>
@@ -524,12 +529,12 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <div class="wrap">
     <div class="sec-head">
       <h2 id="prob-h">Where businesses lose customers online</h2>
-      <p class="lede">Most people decide who to call from their phone in a few minutes. These are the three things I see most often sending them to a competitor instead.</p>
+      <p class="lede">People decide who to call in minutes, usually on their phone. These three things send them elsewhere.</p>
     </div>
     <div class="pains">
-      <article class="pain"><h3>It’s hard to get in touch</h3><p>The button is buried, the form is long, or the only option is to call during business hours. People who are ready to reach out in the evening go somewhere else.</p><p class="cost">Cost: the customers who were ready to buy</p></article>
-      <article class="pain"><h3>The details are out of date</h3><p>Old hours, old prices, a team member who left last year. Visitors notice, and they start wondering what else is wrong.</p><p class="cost">Cost: trust, and time spent answering calls</p></article>
-      <article class="pain"><h3>You don’t show up in “near me” searches</h3><p>No pages for the services people search for, and a Google profile that hasn’t been touched in months.</p><p class="cost">Cost: your most valuable work</p></article>
+      <article class="pain"><h3>It’s hard to get in touch</h3><p>Buried buttons, long forms, or phone-only contact during business hours.</p><p class="cost">Cost: the customers who were ready to buy</p></article>
+      <article class="pain"><h3>The details are out of date</h3><p>Old hours, old prices or old staff make visitors question everything else.</p><p class="cost">Cost: trust, and time spent answering calls</p></article>
+      <article class="pain"><h3>You don’t show up in “near me” searches</h3><p>No service pages and a neglected Google profile mean competitors appear first.</p><p class="cost">Cost: your most valuable work</p></article>
     </div>
   </div>
 </section>
@@ -540,7 +545,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <div class="wrap">
     <div class="sec-head">
       <h2 id="calc-h">What’s one more customer worth to you?</h2>
-      <p class="lede">Move the sliders to match your business. Most plans pay for themselves with very little.</p>
+      <p class="lede">Adjust the sliders to your business and see what a plan returns.</p>
     </div>
     <div class="calc">
       <div class="calc-in">
@@ -578,7 +583,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
     <div>
       <p class="eyebrow">Free, and no call required</p>
       <h2 id="rev-h" style="margin-top:14px">Find out what your site is <span class="hl hl-b">costing</span> you.</h2>
-      <p class="lede" style="margin-top:20px">Send me your website and I’ll record a short video walking through it the way a new customer would. You’ll see exactly where people get stuck and what I’d fix first. Keep it and use it however you like, even if we never work together.</p>
+      <p class="lede" style="margin-top:20px">Send me your website and I’ll record a short video showing where customers get stuck and what to fix first. It’s yours to keep, whether or not we work together.</p>
     </div>
     <div class="offer-card">
       <span class="free">Free review</span>
@@ -598,7 +603,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <div class="wrap">
     <div class="sec-head">
       <h2 id="work-h">Real sites, live today.</h2>
-      <p class="lede">Click any screenshot to open the actual site. Every one is being used by a real business right now.</p>
+      <p class="lede">Every site is live. Click a screenshot to visit it.</p>
     </div>
     <article class="case">
       <a class="shot" href="https://harbourside-dental-five.vercel.app" target="_blank" rel="noopener">
@@ -608,11 +613,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       <div class="f-copy">
         <span class="chip tag">Dental practice</span>
         <h3>Harbourside Dental</h3>
-        <dl>
-          <div><dt>The problem</dt><dd>The practice had just changed its name and needed the new federal dental plan explained without the government wording.</dd></div>
-          <div><dt>What I built</dt><dd>Thirty-plus services in five categories, a plain-language eligibility checklist, dentist profiles, hours and appointment requests.</dd></div>
-          <div><dt>Why it works</dt><dd>Related services link to each other, so someone reading about root canals also finds crowns, and every page ends with a way to book.</dd></div>
-        </dl>
+        <p class="case-line">A renamed practice that needed the federal dental plan explained in plain language.</p>
+        <ul class="ba-list"><li>30+ service pages</li><li>CDCP eligibility guide</li><li>Appointment requests</li><li>Dentist profiles</li></ul>
         <a class="visit" href="https://harbourside-dental-five.vercel.app" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a>
       </div>
     </article>
@@ -624,11 +626,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       <div class="f-copy">
         <span class="chip tag">Real estate</span>
         <h3>Sell With Sorrell</h3>
-        <dl>
-          <div><dt>The problem</dt><dd>An agent who wanted listings that update themselves, and a reason for people to get in touch before they’re ready to phone anyone.</dd></div>
-          <div><dt>What I built</dt><dd>Live MLS listings, map search, a mortgage calculator, home evaluations, and browsing across ten neighbourhoods.</dd></div>
-          <div><dt>Why it works</dt><dd>Home evaluations and listing alerts give visitors a reason to leave their details months before they’re ready to call.</dd></div>
-        </dl>
+        <p class="case-line">An agent who needed listings that update themselves and a reason for buyers to get in touch early.</p>
+        <ul class="ba-list"><li>Live MLS listings</li><li>Map search</li><li>Home evaluations</li><li>Mortgage calculator</li></ul>
         <a class="visit" href="https://sellwithsorrell.com" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a>
       </div>
     </article>
@@ -641,11 +640,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       <div class="f-copy">
         <span class="chip tag">Church</span>
         <h3>NorthPark Worship Centre</h3>
-        <dl>
-          <div><dt>The goal</dt><dd>A growing church wanted people to be able to join Sunday service from anywhere, and families to sign up for summer day camp without coming in.</dd></div>
-          <div><dt>What I built</dt><dd>Live-streamed services, a sermon archive, eight ministry pages, an events calendar, online giving and full day-camp registration.</dd></div>
-          <div><dt>Why it works</dt><dd>Service times and the Watch Live button are the first things you see, so anyone tuning in remotely is one click from the stream.</dd></div>
-        </dl>
+        <p class="case-line">A church that wanted people to join Sunday service from anywhere and families to register for camp online.</p>
+        <ul class="ba-list"><li>Live-streamed services</li><li>Sermon archive</li><li>Online registration</li><li>Online giving</li></ul>
         <a class="visit" href="https://northpark-worship-centre.vercel.app" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a>
       </div>
     </article>
@@ -678,7 +674,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <div class="wrap">
     <div class="sec-head">
       <h2 id="res-h">The research behind the work.</h2>
-      <p class="lede">Three UX projects from my University of Toronto training, each done in a team of four. They’re why I ask so many questions before designing anything.</p>
+      <p class="lede">Team projects from my UX/UI training at the University of Toronto.</p>
     </div>
     <div class="res-grid">
       <article class="res">
@@ -686,9 +682,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
         <div class="res-body">
           <p class="res-role">My role: UX research, UI design, front end</p>
           <h3>StriveHive</h3>
-          <p>A planning tool for young adults losing their days to procrastination.</p>
           <p class="res-stat"><b>100%</b><span>of people we surveyed checked social media within 30 minutes of waking</span></p>
-          <p class="res-out"><strong>What we did:</strong> every competitor could be cheated by logging fake tasks for points, so we built around the habit instead of a scoreboard.</p>
+          <p class="res-out"><strong>What we did:</strong> built around lasting habits instead of points that could be gamed.</p>
         </div>
       </article>
       <article class="res">
@@ -696,9 +691,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
         <div class="res-body">
           <p class="res-role">My role: UX research and design</p>
           <h3>Children Believe</h3>
-          <p>A redesign for a Canadian children’s charity whose donors hesitated before giving.</p>
           <p class="res-stat"><b>76%</b><span>said a charity’s visible impact decides whether they donate at all</span></p>
-          <p class="res-out"><strong>What we did:</strong> put proof of impact on the first screen and split the long donation form into two steps, which stopped people dropping off.</p>
+          <p class="res-out"><strong>What we did:</strong> put proof of impact first and split donating into two steps, which stopped drop-off.</p>
         </div>
       </article>
       <article class="res">
@@ -706,9 +700,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
         <div class="res-body">
           <p class="res-role">My role: UX designer</p>
           <h3>WingPet</h3>
-          <p>An app concept to help pet owners find activities and people to share them with.</p>
           <p class="res-stat"><b>Safety</b><span>not matching, was what stopped owners from meeting up</span></p>
-          <p class="res-out"><strong>What we did:</strong> moved location sharing and activity choice ahead of profiles, so people felt in control of a first meet-up.</p>
+          <p class="res-out"><strong>What we did:</strong> put location and activity choice ahead of profiles, so first meet-ups felt safe.</p>
         </div>
       </article>
     </div>
@@ -719,35 +712,20 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 
 
-<section class="who" aria-labelledby="get-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="get-h">Everything your site needs to do.</h2>
-      <p class="lede">Built around how people actually choose who to call.</p>
-    </div>
-    <ul class="features">
-      <li><b>Easy ways to reach you</b><span>Call, book or enquire from any page, with every message sent straight to you.</span></li>
-      <li><b>A page for every service</b><span>Written so customers understand what you do and Google knows when to show you.</span></li>
-      <li><b>Built for phones first</b><span>Because that’s where most of your visitors are.</span></li>
-      <li><b>Real photos, real people</b><span>Your team and your space, because people want to know who they’re dealing with.</span></li>
-      <li><b>Found on Google</b><span>Local search basics and your Google Business Profile, set up properly from day one.</span></li>
-      <li><b>Words written for you</b><span>I write the copy too, so you’re never stuck staring at a blank page.</span></li>
-    </ul>
-  </div>
-</section>
+
 
 
 <section id="how" aria-labelledby="how-h">
   <div class="wrap">
     <div class="sec-head">
       <h2 id="how-h">From review to launch.</h2>
-      <p class="lede">No long discovery phase and no jargon. I’ll explain what I’m doing as I go.</p>
+      <p class="lede">Four steps, no jargon.</p>
     </div>
     <ol class="steps">
-      <li><h3>Your free review</h3><p>A short video showing what’s working on your current site and what isn’t.</p><span class="when">within 3 business days</span></li>
-      <li><h3>A fixed quote</h3><p>If you’d like my help, one clear price for the build plus the plan that fits.</p><span class="when">within 24 hours of our chat</span></li>
-      <li><h3>Design, words and build</h3><p>I write the copy too. You review everything before it goes live.</p><span class="when">usually 3 to 6 weeks</span></li>
-      <li><h3>Launch, then ask away</h3><p>Your plan starts at launch. Need something changed? Just send it.</p><span class="when">for as long as you like</span></li>
+      <li><h3>Your free review</h3><p>A short video on what’s working and what isn’t.</p><span class="when">within 3 business days</span></li>
+      <li><h3>A fixed quote</h3><p>One clear price for the build and plan.</p><span class="when">within 24 hours of our chat</span></li>
+      <li><h3>Design, words and build</h3><p>I write the copy. You approve everything first.</p><span class="when">usually 3 to 6 weeks</span></li>
+      <li><h3>Launch, then ask away</h3><p>Your plan starts. Send changes anytime.</p><span class="when">for as long as you like</span></li>
     </ol>
   </div>
 </section>
@@ -757,7 +735,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <div class="wrap">
     <div class="sec-head">
       <h2 id="plans-h">Unlimited edits on <span class="hl hl-c">every plan.</span></h2>
-      <p class="lede">The plans differ in how fast I make your changes and how much I do to grow your business. No hourly billing, ever.</p>
+      <p class="lede">Plans differ by how fast changes are made and how much growth work is included.</p>
     </div>
     <div class="billing">
       <label for="annual" id="annual-l">Pay yearly</label>
@@ -792,8 +770,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       </article>
     </div>
     <div class="plans-note">
-      <p><b>Your site is built first.</b> Every build is custom, with a fixed price agreed before I start.</p>
-      <p><b>Plans start at launch.</b> The first 12 months are on a plan, then it’s month to month.</p>
+      <p><b>Fixed build price.</b> Agreed before any work starts, and you approve everything before launch.</p>
+      <p><b>12 months, then month to month.</b> Plans begin at launch.</p>
       <p><b>Prices are in Canadian dollars</b>, plus HST.</p>
     </div>
     <p class="plans-cta">Not sure which plan fits? <a href="#review">Start with the free review</a> and I’ll tell you honestly, even if it’s the cheapest one.</p>
@@ -804,7 +782,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <div class="wrap">
     <div class="sec-head">
       <h2 id="edits-h">So what counts as an edit?</h2>
-      <p class="lede">If it changes what’s already on your site, it’s free. If it adds something new, I’ll quote it first so there are no surprises.</p>
+      <p class="lede">Changes to existing content are free. New additions are quoted first.</p>
     </div>
     <div class="edits-grid">
       <div class="bucket free">
@@ -818,23 +796,12 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
         <ul>
           <li>Brand-new pages</li><li>New features</li><li>A full redesign</li><li>Online booking integration</li><li>A second language</li>
         </ul>
-        <p>You’ll know the price before I start, and nothing happens until you say yes.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0" aria-labelledby="risk-h">
-  <div class="wrap">
-    <h2 id="risk-h" style="margin-bottom:36px">No surprises, ever.</h2>
-    <ul class="promises">
-      <li><b>Fixed price before I start</b><span>One clear quote. Nothing begins until you say yes.</span></li>
-      <li><b>You approve everything</b><span>Nothing goes live until you’ve seen it and you’re happy.</span></li>
-      <li><b>Edits never cost extra</b><span>On every plan, for as long as you’re with me.</span></li>
-      <li><b>Month to month after year one</b><span>Stay because it’s working, not because you’re locked in.</span></li>
-    </ul>
-  </div>
-</section>
+
 
 <section class="about" aria-labelledby="about-h">
   <svg class="deco deco-rings" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
@@ -845,9 +812,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
     <div class="about-copy">
       <p class="eyebrow">Hi, I’m Maya</p>
       <h2 id="about-h" style="margin-top:14px">You’ll always know who’s working on your site.</h2>
-      <p>I started out making graphics and illustration. People kept asking me for websites instead, so I learned to build them, then trained in UX/UI at the University of Toronto. That’s why I ask so many questions before I design anything.</p>
-      <p>I also come from marketing, with work covering around 2,000 Google Business Profiles, so I think about whether your site gets found as much as how it looks. Accessibility is part of every build, not an afterthought.</p>
-      <p><strong>I work solo, so I’m the only person who will ever work on your site.</strong> I’ll be your point of contact for everything, from your first review to every change after launch.</p>
+      <p>I trained in UX/UI at the University of Toronto and come from marketing, with work covering around 2,000 Google Business Profiles. I design for how a site looks, how it’s found, and how accessible it is.</p>
+      <p><strong>I work solo, so I’m the only person who will ever work on your site</strong> and your point of contact for everything, from your first review to every change after launch.</p>
       <p class="sig">Maya Ritchie</p>
     </div>
   </div>
@@ -860,7 +826,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
     <div class="contact-card">
       <div>
         <h2 id="contact-h">Get your free website review.</h2>
-        <p class="lede">Tell me where to find your site. I’ll send a short video within 3 business days showing what I’d fix first and why. No call, no obligation.</p>
+        <p class="lede">Send your website. You’ll get a short video within 3 business days. No call, no obligation.</p>
         <div class="direct">
           <span>Or email me directly</span>
           <a href="mailto:mayaritchie95@gmail.com">mayaritchie95@gmail.com</a>
@@ -891,7 +857,6 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       <details><summary>Are edits really unlimited?</summary><p>Yes. Any change to what’s already on your site is included, as often as you need it. Your plan decides how quickly it’s done: within five business days on Essentials, one business day on Care, and the same day on Growth.</p></details>
       <details><summary>Why not just pay $20 a month for hosting?</summary><p>That keeps a site online. My plans include a person who keeps it current, secure and working for you, so you never have to log in and edit anything yourself.</p></details>
       <details><summary>Do I own my website?</summary><p>Your domain and your content are yours. If you ever decide to leave after your first year, I’ll help you move.</p></details>
-      <details><summary>Do you take the photos?</summary><p>Real photos of your team and space work far better than stock images. I can work with photos you have or bring in a local photographer.</p></details>
       <details><summary>Do I need to be good with technology?</summary><p>Not at all. If you can send a text or an email, you can work with me.</p></details>
     </div>
   </div>
