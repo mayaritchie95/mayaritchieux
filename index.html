@@ -866,16 +866,22 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
   // request queue
   var Q=[
-    ['DC','Dental clinic','Saturday hours are changing to 9 to 2 starting next week.'],
-    ['RE','Realtor','Just listed 14 Lakeshore Rd. Can it go at the top of the homepage?'],
-    ['CA','Café','New fall menu attached. Can you swap it in?'],
-    ['SA','Salon','Jess joined the team! Here’s her bio and photo.'],
-    ['CO','Contractor','Add these kitchen photos to the project gallery please.'],
-    ['DC','Dental clinic','We’re closed Dec 24 to Jan 2. Can you post that?'],
-    ['RE','Realtor','Open house Sunday 1 to 3. Can we add a banner?'],
-    ['CA','Café','We’re open until 9 on Fridays now.']
+    ['DC','Dental clinic','Dr. Amira just joined our team! Can we add her to the website? Bio and headshot attached.'],
+    ['CP','Day camp','We’re starting a summer program in July. Can you add it with a sign-up form?'],
+    ['CA','Café','Our new fall menu is ready. Can you swap out the old one? Pumpkin loaf is back!'],
+    ['RE','Realtor','The Elm St house just sold 🎉 can you mark it sold and move it to past listings?'],
+    ['SA','Salon','Someone left a really nice Google review. Can we put it on the homepage?'],
+    ['CO','Contractor','Here are before and after photos from the Hendricks kitchen. Can they go in the gallery?'],
+    ['PT','Physio clinic','We’re direct billing to Sun Life now. Can the insurance page say that?'],
+    ['FL','Florist','Can you add a Mother’s Day banner? Orders close May 8.'],
+    ['DC','Dental clinic','We’re closed Dec 24 to Jan 2. Can you post that somewhere people will see it?'],
+    ['GY','Gym','Jordan is leaving at the end of the month. Can you take him off the trainers page?'],
+    ['CA','Café','We got a patio permit! Can we add “patio open” to the hours?'],
+    ['RE','Realtor','Spelling mistake on my About page, it says “Niagra.” Sorry!'],
+    ['SA','Salon','Prices are going up $5 on January 1. Here’s the new list.'],
+    ['CO','Contractor','We do decks now too. Can we add that to the services?']
   ];
-  var tint=['','re','mi'];
+  var tint=['','re','mi','re','','mi','','re','mi'];
   var times=['1h 40m','3h 05m','52m','2h 18m','4h 10m','1h 12m','38m'];
   var list=document.getElementById('queue');
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
