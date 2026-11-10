@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maya Ritchie UX</title>
 <meta name="description" content="Websites for dentists and realtors, designed, written and built by one person. Unlimited edits on every plan, no hourly billing.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg fill='none' stroke='%233B3A61'%3E%3Ccircle cx='200' cy='200' r='160' stroke-width='22'/%3E%3Ccircle cx='200' cy='150' r='110' stroke-width='12'/%3E%3Ccircle cx='200' cy='250' r='110' stroke-width='12'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Ccircle cx='200' cy='200' r='200' fill='%233B3A61'/%3E%3Cg fill='none' stroke='%23fff'%3E%3Ccircle cx='200' cy='200' r='150' stroke-width='18'/%3E%3Ccircle cx='200' cy='155' r='100' stroke-width='10'/%3E%3Ccircle cx='200' cy='245' r='100' stroke-width='10'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600;700&family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
@@ -85,8 +85,9 @@ header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--pa
 header.top.scrolled{border-bottom-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand .logo{width:40px;height:40px;color:var(--ink);flex:none;transition:transform .6s ease}
-.brand:hover .logo{transform:rotate(90deg)}
+.brand .logo-badge{width:44px;height:44px;border-radius:50%;background:#3B3A61;display:grid;place-items:center;flex:none;transition:transform .6s ease}
+.brand .logo{width:34px;height:34px;color:#fff}
+.brand:hover .logo-badge{transform:rotate(90deg)}
 .brand b{font-family:var(--script);font-weight:400;font-size:34px;letter-spacing:0;line-height:1}
 .brand span{font-family:var(--mono);font-size:12px;color:var(--soft)}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
@@ -237,7 +238,7 @@ section{padding:96px 0}
 
 /* about */
 .about{background:var(--card);border-block:1px solid var(--line)}
-.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
 .photos{position:relative;padding:0 40px 60px 0}
 .photos .p1{border-radius:18px;border:1px solid var(--line);aspect-ratio:4/5;object-fit:cover;width:100%}
 .photos .p2{position:absolute;right:0;bottom:0;width:52%;border-radius:14px;border:6px solid var(--card);box-shadow:var(--shadow);transform:rotate(3deg);aspect-ratio:3/2;object-fit:cover}
@@ -259,7 +260,7 @@ section{padding:96px 0}
 .faq details p{padding:0 0 24px;color:var(--soft);max-width:62ch;font-size:18px}
 
 /* contact */
-.contact{padding-bottom:110px}
+.contact{padding-bottom:88px}
 .contact-card{background:#3B3A61;color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
 .contact-card h2{color:#fff}
 .contact-card .lede{color:#D9D8EE;margin-top:18px}
@@ -281,8 +282,7 @@ form .btn{grid-column:1/-1;justify-content:center;background:var(--mark);color:#
 .form-msg{grid-column:1/-1;font-size:14px;min-height:22px;color:#E6E5F5}
 @media (max-width:860px){.contact-card{grid-template-columns:1fr;padding:36px 24px;gap:36px}form{grid-template-columns:1fr}}
 
-footer{padding:28px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+
 
 
 
@@ -295,7 +295,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .proof{background:#3B3A61;color:#fff;padding:80px 0}
 .proof-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center}
 .quote{margin:0;position:relative}
-.q-logo{width:64px;height:64px;color:var(--mark);margin-bottom:22px}
+.q-logo{width:64px;height:64px;color:#fff;margin-bottom:22px}
 .quote blockquote{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(28px,3.4vw,40px);line-height:1.22;text-wrap:balance}
 .quote figcaption{display:flex;align-items:center;gap:14px;margin-top:26px;font-size:16px;color:#D9D8EE}
 .q-av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#FFE3EB;color:#3B3A61;font-weight:900;font-size:17px;flex:none}
@@ -306,10 +306,6 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 
 .referral p:last-child{color:#E6E5F5;font-size:17px}
 @media (max-width:860px){.proof-grid{grid-template-columns:1fr;gap:40px}.referral{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.2);padding-top:32px}}
-.foot-brand{display:flex;align-items:center;gap:10px}
-.foot-brand svg{width:28px;height:28px;color:var(--ink)}
-.foot-links{display:flex;gap:20px;flex-wrap:wrap}
-.foot-links a{color:var(--soft)}
 
 
 /* research */
@@ -330,26 +326,52 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 @media (max-width:940px){.res-grid{grid-template-columns:1fr}}
 
 
-/* before / after */
-.ba{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center;margin-top:88px}
-.ba-copy h3{font-family:var(--display);font-size:clamp(32px,3.6vw,42px);font-weight:700;line-height:1.05;margin:14px 0 16px}
-.ba-copy p{color:var(--soft)}
-.ba-copy strong{color:var(--ink)}
-.ba-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.ba-list li{padding:7px 13px;border-radius:999px;background:var(--go-bg);color:var(--ink);font-size:15px;font-weight:700}
-.ba-copy .visit{margin-top:22px;display:inline-flex;gap:8px;font-weight:700;color:var(--grape);text-underline-offset:4px}
-.ba-frame{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:1400/990;background:var(--card);touch-action:pan-y}
-.ba-frame > img,.ba-before img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
-.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(59,58,97,.25);pointer-events:none}
-.ba-handle span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#3B3A61;display:grid;place-items:center;font-weight:900;font-size:18px;box-shadow:0 6px 20px -6px rgba(0,0,0,.4)}
-.ba-tag{position:absolute;bottom:14px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;pointer-events:none}
-.ba-tag-b{left:14px;background:#3B3A61;color:#fff}
-.ba-tag-a{right:14px;background:#FFC53D;color:#3B3A61}
-.ba-frame input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
-.ba-frame:focus-within .ba-handle span{outline:3px solid var(--grape);outline-offset:2px}
 .others{grid-template-columns:auto minmax(0,560px) !important}
 @media (max-width:860px){.ba{grid-template-columns:1fr;gap:24px;margin-top:64px}.others{grid-template-columns:1fr !important}}
+
+.headshot{margin:0;position:relative}
+.headshot img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:24px;position:relative;z-index:1}
+.headshot::before{content:"";position:absolute;inset:28px -28px -28px 28px;border-radius:24px;background:var(--grape);opacity:.14}
+.about-copy strong{color:var(--ink)}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:48px}.headshot{max-width:460px}}
+.faq-head{text-align:center;margin-bottom:40px}
+#faq{padding-top:0}
+.faq{max-width:820px;margin:0 auto}
+.site-foot{background:#2C2B4B;color:#D9D8EE;padding:72px 0 0;font-size:16px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:56px}
+.foot-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.foot-brand svg{width:48px;height:48px;color:#fff}
+.foot-brand b{font-family:var(--script);font-weight:400;font-size:38px;line-height:1}
+.foot-about p{margin-top:18px;max-width:40ch;color:#CFCEE6}
+.foot-cta{margin-top:24px;background:var(--mark);color:#3B3A61;border-color:var(--mark)}
+.foot-col{display:flex;flex-direction:column;gap:10px}
+.foot-col h3{font-family:var(--body);font-size:13px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px}
+.foot-col a{color:#E6E5F5;text-decoration:none}
+.foot-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.foot-col span{color:#B9B8D6;font-size:15px;margin-top:6px}
+.foot-base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 28px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#B9B8D6}
+.foot-base a{color:#E6E5F5}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr;gap:36px}}
+@media (max-width:700px){.site-foot{padding-bottom:84px}}
+/* background visuals */
+.hero,.problem,#calc,.offer,#work,.who,#research,#how,#plans,.about,.contact{position:relative;isolation:isolate;overflow:hidden}
+.deco{position:absolute;z-index:-1;pointer-events:none}
+.deco-rings{width:620px;height:620px;color:var(--grape);opacity:.07}
+.deco-blob{width:520px;height:520px;border-radius:50%;filter:blur(70px);opacity:.35}
+.deco-dots{background-image:radial-gradient(var(--line) 1.6px,transparent 1.6px);background-size:22px 22px;opacity:.9}
+.hero .deco-blob.b1{background:#FFC53D;top:-160px;right:-120px;opacity:.22}
+.hero .deco-blob.b2{background:#6E5DF0;bottom:-260px;left:-200px;opacity:.12}
+.problem .deco-rings{right:-220px;top:-180px}
+#calc .deco-dots{left:0;top:0;width:340px;height:260px;-webkit-mask-image:linear-gradient(135deg,#000,transparent 70%);mask-image:linear-gradient(135deg,#000,transparent 70%)}
+.offer .deco-blob{background:#FF8FAB;left:-200px;top:20%;opacity:.16}
+#work .deco-rings{left:-260px;top:38%;opacity:.05}
+#research .deco-dots{right:0;bottom:0;width:420px;height:320px;-webkit-mask-image:linear-gradient(315deg,#000,transparent 70%);mask-image:linear-gradient(315deg,#000,transparent 70%)}
+#plans .deco-blob{background:#5FD9B4;right:-180px;top:80px;opacity:.16}
+.about .deco-rings{right:-240px;bottom:-260px;opacity:.06}
+.proof{position:relative;isolation:isolate;overflow:hidden}
+.proof .deco-rings{color:#fff;opacity:.06;right:-180px;top:-200px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .deco-blob{opacity:.1 !important}}
+:root[data-theme="dark"] .deco-blob{opacity:.1 !important}
 
 /* audience switching */
 body[data-aud="d"] .r-only, body[data-aud="r"] .d-only{display:none !important}
@@ -446,7 +468,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 <header class="top" id="top">
   <div class="wrap nav">
-    <a class="brand" href="#top"><svg class="logo" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg><b>Maya Ritchie</b><span>UX · Niagara</span></a>
+    <a class="brand" href="#top"><span class="logo-badge"><svg class="logo" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg></span><b>Maya Ritchie</b><span>UX · Niagara</span></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="#calc">What it’s worth</a></li>
@@ -462,6 +484,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 <main>
 <section class="hero" aria-labelledby="h1">
+  <span class="deco deco-blob b1" aria-hidden="true"></span><span class="deco deco-blob b2" aria-hidden="true"></span>
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">Websites for local businesses</p>
@@ -497,13 +520,14 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 </div>
 
 <section class="problem" aria-labelledby="prob-h">
+  <svg class="deco deco-rings" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
   <div class="wrap">
     <div class="sec-head">
       <h2 id="prob-h">Where businesses lose customers online</h2>
       <p class="lede">Most people decide who to call from their phone in a few minutes. These are the three things I see most often sending them to a competitor instead.</p>
     </div>
     <div class="pains">
-      <article class="pain"><h3>It’s hard to get in touch</h3><p>The button is buried, the form is long, or the only option is to call during business hours. People who are ready at 9 pm go somewhere else.</p><p class="cost">Cost: the customers who were ready to buy</p></article>
+      <article class="pain"><h3>It’s hard to get in touch</h3><p>The button is buried, the form is long, or the only option is to call during business hours. People who are ready to reach out in the evening go somewhere else.</p><p class="cost">Cost: the customers who were ready to buy</p></article>
       <article class="pain"><h3>The details are out of date</h3><p>Old hours, old prices, a team member who left last year. Visitors notice, and they start wondering what else is wrong.</p><p class="cost">Cost: trust, and time spent answering calls</p></article>
       <article class="pain"><h3>You don’t show up in “near me” searches</h3><p>No pages for the services people search for, and a Google profile that hasn’t been touched in months.</p><p class="cost">Cost: your most valuable work</p></article>
     </div>
@@ -512,6 +536,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 
 <section id="calc" aria-labelledby="calc-h">
+  <span class="deco deco-dots" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head">
       <h2 id="calc-h">What’s one more customer worth to you?</h2>
@@ -548,6 +573,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 </section>
 
 <section class="offer" id="review" aria-labelledby="rev-h">
+  <span class="deco deco-blob" aria-hidden="true"></span>
   <div class="wrap offer-grid">
     <div>
       <p class="eyebrow">Free, and no call required</p>
@@ -568,6 +594,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 </section>
 
 <section id="work" aria-labelledby="work-h">
+  <svg class="deco deco-rings" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
   <div class="wrap">
     <div class="sec-head">
       <h2 id="work-h">Real sites, live today.</h2>
@@ -606,23 +633,20 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       </div>
     </article>
 
-    <article class="ba">
-      <div class="ba-copy">
-        <span class="chip tag">Church · before &amp; after</span>
+    <article class="case">
+      <a class="shot" href="https://northpark-worship-centre.vercel.app" target="_blank" rel="noopener">
+        <div class="chrome"><i></i><i></i><i></i><span>northpark-worship-centre.vercel.app</span></div>
+        <img src="img/np-after.jpg" width="1400" height="990" alt="NorthPark Worship Centre homepage with a Watch Live button">
+      </a>
+      <div class="f-copy">
+        <span class="chip tag">Church</span>
         <h3>NorthPark Worship Centre</h3>
-        <p>They were on a free template with service times in a list and a day camp that took sign-ups in person on Wednesday nights. Now people can <strong>tune in to Sunday service remotely</strong>, catch up on past sermons, and register for day camp online.</p>
-        <ul class="ba-list">
-          <li>Live-streamed services</li><li>Sermon archive</li><li>Online day-camp registration</li><li>Eight ministry pages</li>
-        </ul>
+        <dl>
+          <div><dt>The goal</dt><dd>A growing church wanted people to be able to join Sunday service from anywhere, and families to sign up for summer day camp without coming in.</dd></div>
+          <div><dt>What I built</dt><dd>Live-streamed services, a sermon archive, eight ministry pages, an events calendar, online giving and full day-camp registration.</dd></div>
+          <div><dt>Why it works</dt><dd>Service times and the Watch Live button are the first things you see, so anyone tuning in remotely is one click from the stream.</dd></div>
+        </dl>
         <a class="visit" href="https://northpark-worship-centre.vercel.app" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="ba-frame" id="ba" style="--pos:50%">
-        <img src="img/np-after.jpg" width="1400" height="990" alt="NorthPark Worship Centre's new website with a Watch Live button">
-        <div class="ba-before"><img src="img/np-before.jpg" width="1400" height="990" alt="The church's old website on a free template"></div>
-        <span class="ba-tag ba-tag-b">Before</span><span class="ba-tag ba-tag-a">After</span>
-        <div class="ba-handle" aria-hidden="true"><span>‹ ›</span></div>
-        <label class="skip" for="ba-range">Drag to compare before and after</label>
-        <input type="range" id="ba-range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
       </div>
     </article>
     <div class="others">
@@ -635,6 +659,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   </div>
 </section>
 <section class="proof" aria-label="What people say">
+  <svg class="deco deco-rings" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
   <div class="wrap proof-grid">
     <figure class="quote">
       <svg class="q-logo" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
@@ -649,6 +674,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   </div>
 </section>
 <section class="research" id="research" aria-labelledby="res-h">
+  <span class="deco deco-dots" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head">
       <h2 id="res-h">The research behind the work.</h2>
@@ -727,6 +753,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 </section>
 
 <section id="plans" style="padding-top:0" aria-labelledby="plans-h">
+  <span class="deco deco-blob" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head">
       <h2 id="plans-h">Unlimited edits on <span class="hl hl-c">every plan.</span></h2>
@@ -783,7 +810,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       <div class="bucket free">
         <h3>Always free <small>on every plan</small></h3>
         <ul>
-          <li>New hours</li><li>Holiday closures</li><li>Text changes</li><li>New photos</li><li>Team bios</li><li>Menu and price updates</li><li>Sale and event banners</li><li>Promo swaps</li><li>New services on an existing page</li><li>Fixing a typo at 9 pm</li>
+          <li>New hours</li><li>Holiday closures</li><li>Text changes</li><li>New photos</li><li>Team bios</li><li>Menu and price updates</li><li>Sale and event banners</li><li>Promo swaps</li><li>New services on an existing page</li><li>Spelling and grammar fixes</li>
         </ul>
       </div>
       <div class="bucket">
@@ -810,36 +837,23 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 </section>
 
 <section class="about" aria-labelledby="about-h">
+  <svg class="deco deco-rings" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
   <div class="wrap about-grid">
-    <figure class="photos">
-      <img class="p1" src="img/maya.jpg" width="800" height="1000" alt="Maya Ritchie, smiling" loading="lazy">
-      <img class="p2" src="img/band.jpg" width="1600" height="1048" alt="Maya performing with her band">
-      <figcaption>Off the clock, I write and record music.</figcaption>
+    <figure class="headshot">
+      <img src="img/maya.jpg" width="800" height="1000" alt="Maya Ritchie">
     </figure>
     <div class="about-copy">
       <p class="eyebrow">Hi, I’m Maya</p>
       <h2 id="about-h" style="margin-top:14px">You’ll always know who’s working on your site.</h2>
       <p>I started out making graphics and illustration. People kept asking me for websites instead, so I learned to build them, then trained in UX/UI at the University of Toronto. That’s why I ask so many questions before I design anything.</p>
       <p>I also come from marketing, with work covering around 2,000 Google Business Profiles, so I think about whether your site gets found as much as how it looks. Accessibility is part of every build, not an afterthought.</p>
-      <p>There’s no account manager and no handoff to a junior team. The person who records your review is the person who writes your pages, builds them, and fixes your hours when they change.</p>
+      <p><strong>I work solo, so I’m the only person who will ever work on your site.</strong> I’ll be your point of contact for everything, from your first review to every change after launch.</p>
       <p class="sig">Maya Ritchie</p>
     </div>
   </div>
 </section>
 
-<section id="faq" aria-labelledby="faq-h">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="faq-h">Questions people usually ask.</h2></div>
-    <div class="faq">
-      <details open><summary>Is the review really free?</summary><p>Yes. You get the video and the list of fixes whether or not we ever work together. If you’d like me to make the changes, I’ll send a fixed quote.</p></details>
-      <details><summary>Are edits really unlimited?</summary><p>Yes. Any change to what’s already on your site is included, as often as you need it. Your plan decides how quickly it’s done: within five business days on Essentials, one business day on Care, and the same day on Growth.</p></details>
-      <details><summary>Why not just pay $20 a month for hosting?</summary><p>That keeps a site online. My plans include a person who keeps it current, secure and working for you, so you never have to log in and edit anything yourself.</p></details>
-      <details><summary>Do I own my website?</summary><p>Your domain and your content are yours. If you ever decide to leave after your first year, I’ll help you move.</p></details>
-      <details><summary>Do you take the photos?</summary><p>Real photos of your team and space work far better than stock images. I can work with photos you have or bring in a local photographer.</p></details>
-      <details><summary>Do I need to be good with technology?</summary><p>Not at all. If you can send a text or an email, you can work with me.</p></details>
-    </div>
-  </div>
-</section>
+
 
 <section class="contact" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
@@ -868,14 +882,46 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
     </div>
   </div>
 </section>
+
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="faq-head"><h2 id="faq-h">Questions people usually ask.</h2></div>
+    <div class="faq">
+      <details open><summary>Is the review really free?</summary><p>Yes. You get the video and the list of fixes whether or not we ever work together. If you’d like me to make the changes, I’ll send a fixed quote.</p></details>
+      <details><summary>Are edits really unlimited?</summary><p>Yes. Any change to what’s already on your site is included, as often as you need it. Your plan decides how quickly it’s done: within five business days on Essentials, one business day on Care, and the same day on Growth.</p></details>
+      <details><summary>Why not just pay $20 a month for hosting?</summary><p>That keeps a site online. My plans include a person who keeps it current, secure and working for you, so you never have to log in and edit anything yourself.</p></details>
+      <details><summary>Do I own my website?</summary><p>Your domain and your content are yours. If you ever decide to leave after your first year, I’ll help you move.</p></details>
+      <details><summary>Do you take the photos?</summary><p>Real photos of your team and space work far better than stock images. I can work with photos you have or bring in a local photographer.</p></details>
+      <details><summary>Do I need to be good with technology?</summary><p>Not at all. If you can send a text or an email, you can work with me.</p></details>
+    </div>
+  </div>
+</section>
 </main>
 
 <a class="sticky-cta btn btn-solid" href="#contact">Get my free website review</a>
 
-<footer>
-  <div class="wrap">
-    <span class="foot-brand"><svg viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>© 2026 Maya Ritchie UX · Web design in Niagara, Ontario</span>
-    <span class="foot-links"><a href="https://www.linkedin.com/in/mayaritchie/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/mayaritchie.music/" target="_blank" rel="noopener">Instagram</a><a href="#top">Back to top ↑</a></span>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-about">
+      <a class="foot-brand" href="#top"><svg viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg><b>Maya Ritchie</b></a>
+      <p>Websites for local businesses, designed, written and built by one person. Unlimited edits on every plan, and no hourly billing.</p>
+      <a class="btn foot-cta" href="#contact">Get my free website review <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <nav class="foot-col" aria-label="Footer">
+      <h3>Explore</h3>
+      <a href="#work">Work</a><a href="#research">Research</a><a href="#calc">What it’s worth</a><a href="#plans">Plans</a><a href="#edits">What counts as an edit</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="foot-col">
+      <h3>Get in touch</h3>
+      <a href="mailto:mayaritchie95@gmail.com">mayaritchie95@gmail.com</a>
+      <a href="https://www.linkedin.com/in/mayaritchie/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://www.instagram.com/mayaritchie.music/" target="_blank" rel="noopener">Instagram ↗</a>
+      <span>Based in Niagara, Ontario. Working with businesses anywhere.</span>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>© 2026 Maya Ritchie UX. All prices in CAD, plus HST.</span>
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
 
@@ -909,8 +955,8 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   var Q=[
     ['DC','Dental clinic','Dr. Amira just joined our team! Can we add her to the website? Bio and headshot attached.'],
     ['CP','Day camp','We’re starting a summer program in July. Can you add it with a sign-up form?'],
-    ['CA','Café','Our new fall menu is ready. Can you swap out the old one? Pumpkin loaf is back!'],
-    ['RE','Realtor','The Elm St house just sold 🎉 can you mark it sold and move it to past listings?'],
+    ['CA','Café','Our new fall menu is ready. Can you swap out the old one?'],
+    ['RE','Realtor','The Elm St house just sold. Can you mark it sold and move it to past listings?'],
     ['SA','Salon','Someone left a really nice Google review. Can we put it on the homepage?'],
     ['CO','Contractor','Here are before and after photos from the Hendricks kitchen. Can they go in the gallery?'],
     ['PT','Physio clinic','We’re direct billing to Sun Life now. Can the insurance page say that?'],
@@ -918,7 +964,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
     ['DC','Dental clinic','We’re closed Dec 24 to Jan 2. Can you post that somewhere people will see it?'],
     ['GY','Gym','Jordan is leaving at the end of the month. Can you take him off the trainers page?'],
     ['CA','Café','We got a patio permit! Can we add “patio open” to the hours?'],
-    ['RE','Realtor','Spelling mistake on my About page, it says “Niagra.” Sorry!'],
+    ['RE','Realtor','There’s a spelling mistake on my About page. It says “Niagra.”'],
     ['SA','Salon','Prices are going up $5 on January 1. Here’s the new list.'],
     ['CO','Contractor','We do decks now too. Can we add that to the services?']
   ];
@@ -945,9 +991,6 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   }
 
 
-  // before/after slider
-  var ba=document.getElementById('ba'),bar=document.getElementById('ba-range');
-  if(ba&&bar)bar.addEventListener('input',function(){ba.style.setProperty('--pos',bar.value+'%')});
 
   // billing toggle
   var sw=document.getElementById('annual');
