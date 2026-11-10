@@ -62,7 +62,10 @@ h2{font-size:clamp(36px,4.6vw,54px);font-weight:700}
 h3{font-family:var(--body);font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
 p{margin:0}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-.hl{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 14 C 40 6, 90 4, 130 7 S 185 12, 197 6' fill='none' stroke='%23FFC53D' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M18 17 C 70 11, 120 10, 170 13' fill='none' stroke='%23FFC53D' stroke-width='3' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E") no-repeat left bottom / 100% .32em;padding:0 .04em .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl{padding:0 .04em .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone;background-repeat:no-repeat;background-position:left bottom}
+.hl-a{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M4 15 C 45 7, 95 5, 135 8 S 186 13, 196 7' fill='none' stroke='%23FFC53D' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M22 19 C 75 13, 125 12, 172 15' fill='none' stroke='%23FFC53D' stroke-width='3' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E");background-size:100% .32em}
+.hl-b{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M3 16 Q 60 11 120 9 T 197 6 L 196 13 Q 140 16 92 19 T 5 23 Z' fill='%23FF8FAB'/%3E%3C/svg%3E");background-size:100% .34em}
+.hl-c{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M3 12 C 30 20, 50 4, 75 12 S 120 20, 145 11 S 185 6, 197 13' fill='none' stroke='%236E5DF0' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:100% .26em}
 .eyebrow{font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:.16em;color:var(--soft);text-transform:uppercase}
 .lede{font-size:20px;line-height:1.6;color:var(--soft);max-width:54ch}
 .skip{position:absolute;left:-999px}
@@ -300,7 +303,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .referral{border-left:1px solid rgba(255,255,255,.2);padding-left:40px}
 .referral .eyebrow{color:#CFCEE6}
 .ref-big{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.2;margin:12px 0 14px}
-.referral .hl{color:#fff}
+
 .referral p:last-child{color:#E6E5F5;font-size:17px}
 @media (max-width:860px){.proof-grid{grid-template-columns:1fr;gap:40px}.referral{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.2);padding-top:32px}}
 .foot-brand{display:flex;align-items:center;gap:10px}
@@ -463,7 +466,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
     <div>
       <p class="eyebrow">Websites for local businesses</p>
       <h1 id="h1" style="margin-top:18px">
-        More customers.<br><span class="hl">Zero website headaches.</span>
+        More customers.<br><span class="hl hl-a">Zero</span> website headaches.
       </h1>
       <p class="lede">A website built to turn visitors into calls, bookings and enquiries, kept current by one person who updates it whenever you ask. Edits are always included, and I never bill by the hour.</p>
       <div class="ctas">
@@ -496,7 +499,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section class="problem" aria-labelledby="prob-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="prob-h">Where businesses lose <span class="hl">customers</span> online</h2>
+      <h2 id="prob-h">Where businesses lose customers online</h2>
       <p class="lede">Most people decide who to call from their phone in a few minutes. These are the three things I see most often sending them to a competitor instead.</p>
     </div>
     <div class="pains">
@@ -511,7 +514,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section id="calc" aria-labelledby="calc-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="calc-h">What’s one more customer <span class="hl">worth to you?</span></h2>
+      <h2 id="calc-h">What’s one more customer worth to you?</h2>
       <p class="lede">Move the sliders to match your business. Most plans pay for themselves with very little.</p>
     </div>
     <div class="calc">
@@ -548,7 +551,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <div class="wrap offer-grid">
     <div>
       <p class="eyebrow">Free, and no call required</p>
-      <h2 id="rev-h" style="margin-top:14px">Find out what your site is <span class="hl">costing you.</span></h2>
+      <h2 id="rev-h" style="margin-top:14px">Find out what your site is <span class="hl hl-b">costing</span> you.</h2>
       <p class="lede" style="margin-top:20px">Send me your website and I’ll record a short video walking through it the way a new customer would. You’ll see exactly where people get stuck and what I’d fix first. Keep it and use it however you like, even if we never work together.</p>
     </div>
     <div class="offer-card">
@@ -567,7 +570,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section id="work" aria-labelledby="work-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="work-h">Real sites, <span class="hl">live today.</span></h2>
+      <h2 id="work-h">Real sites, live today.</h2>
       <p class="lede">Click any screenshot to open the actual site. Every one is being used by a real business right now.</p>
     </div>
     <article class="case">
@@ -640,7 +643,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
     </figure>
     <div class="referral">
       <p class="eyebrow">How clients find me</p>
-      <p class="ref-big">Every project so far came from a <span class="hl">referral.</span></p>
+      <p class="ref-big">Every project so far came from a referral.</p>
       <p>People like what I make and pass my name on. I keep my client list short on purpose, so everyone gets proper attention.</p>
     </div>
   </div>
@@ -648,7 +651,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section class="research" id="research" aria-labelledby="res-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="res-h">The research <span class="hl">behind the work.</span></h2>
+      <h2 id="res-h">The research behind the work.</h2>
       <p class="lede">Three UX projects from my University of Toronto training, each done in a team of four. They’re why I ask so many questions before designing anything.</p>
     </div>
     <div class="res-grid">
@@ -693,7 +696,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section class="who" aria-labelledby="get-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="get-h">Everything your site <span class="hl">needs to do.</span></h2>
+      <h2 id="get-h">Everything your site needs to do.</h2>
       <p class="lede">Built around how people actually choose who to call.</p>
     </div>
     <ul class="features">
@@ -711,7 +714,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section id="how" aria-labelledby="how-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="how-h">From review to <span class="hl">launch.</span></h2>
+      <h2 id="how-h">From review to launch.</h2>
       <p class="lede">No long discovery phase and no jargon. I’ll explain what I’m doing as I go.</p>
     </div>
     <ol class="steps">
@@ -726,7 +729,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section id="plans" style="padding-top:0" aria-labelledby="plans-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="plans-h">Unlimited edits on <span class="hl">every plan.</span></h2>
+      <h2 id="plans-h">Unlimited edits on <span class="hl hl-c">every plan.</span></h2>
       <p class="lede">The plans differ in how fast I make your changes and how much I do to grow your business. No hourly billing, ever.</p>
     </div>
     <div class="billing">
@@ -773,7 +776,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section id="edits" style="padding-top:0" aria-labelledby="edits-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="edits-h">So what counts as <span class="hl">an edit?</span></h2>
+      <h2 id="edits-h">So what counts as an edit?</h2>
       <p class="lede">If it changes what’s already on your site, it’s free. If it adds something new, I’ll quote it first so there are no surprises.</p>
     </div>
     <div class="edits-grid">
@@ -796,7 +799,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 <section style="padding-top:0" aria-labelledby="risk-h">
   <div class="wrap">
-    <h2 id="risk-h" style="margin-bottom:36px">No surprises, <span class="hl">ever.</span></h2>
+    <h2 id="risk-h" style="margin-bottom:36px">No surprises, ever.</h2>
     <ul class="promises">
       <li><b>Fixed price before I start</b><span>One clear quote. Nothing begins until you say yes.</span></li>
       <li><b>You approve everything</b><span>Nothing goes live until you’ve seen it and you’re happy.</span></li>
@@ -826,7 +829,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 <section id="faq" aria-labelledby="faq-h">
   <div class="wrap">
-    <div class="sec-head"><h2 id="faq-h">Questions people <span class="hl">usually ask.</span></h2></div>
+    <div class="sec-head"><h2 id="faq-h">Questions people usually ask.</h2></div>
     <div class="faq">
       <details open><summary>Is the review really free?</summary><p>Yes. You get the video and the list of fixes whether or not we ever work together. If you’d like me to make the changes, I’ll send a fixed quote.</p></details>
       <details><summary>Are edits really unlimited?</summary><p>Yes. Any change to what’s already on your site is included, as often as you need it. Your plan decides how quickly it’s done: within five business days on Essentials, one business day on Care, and the same day on Growth.</p></details>
