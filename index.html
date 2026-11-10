@@ -62,7 +62,7 @@ h2{font-size:clamp(36px,4.6vw,54px);font-weight:700}
 h3{font-family:var(--body);font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
 p{margin:0}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-.hl{padding:0 .08em;background:linear-gradient(transparent 58%,var(--mark) 58%,var(--mark) 90%,transparent 90%);padding:0 .08em}
+.hl{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 14 C 40 6, 90 4, 130 7 S 185 12, 197 6' fill='none' stroke='%23FFC53D' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M18 17 C 70 11, 120 10, 170 13' fill='none' stroke='%23FFC53D' stroke-width='3' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E") no-repeat left bottom / 100% .32em;padding:0 .04em .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .eyebrow{font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:.16em;color:var(--soft);text-transform:uppercase}
 .lede{font-size:20px;line-height:1.6;color:var(--soft);max-width:54ch}
 .skip{position:absolute;left:-999px}
@@ -300,7 +300,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .referral{border-left:1px solid rgba(255,255,255,.2);padding-left:40px}
 .referral .eyebrow{color:#CFCEE6}
 .ref-big{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.2;margin:12px 0 14px}
-.referral .hl{background:none;color:var(--mark)}
+.referral .hl{color:#fff}
 .referral p:last-child{color:#E6E5F5;font-size:17px}
 @media (max-width:860px){.proof-grid{grid-template-columns:1fr;gap:40px}.referral{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.2);padding-top:32px}}
 .foot-brand{display:flex;align-items:center;gap:10px}
@@ -325,6 +325,28 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .res-out strong{color:var(--ink)}
 .res-link{margin-top:32px;font-size:19px}
 @media (max-width:940px){.res-grid{grid-template-columns:1fr}}
+
+
+/* before / after */
+.ba{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center;margin-top:88px}
+.ba-copy h3{font-family:var(--display);font-size:clamp(32px,3.6vw,42px);font-weight:700;line-height:1.05;margin:14px 0 16px}
+.ba-copy p{color:var(--soft)}
+.ba-copy strong{color:var(--ink)}
+.ba-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.ba-list li{padding:7px 13px;border-radius:999px;background:var(--go-bg);color:var(--ink);font-size:15px;font-weight:700}
+.ba-copy .visit{margin-top:22px;display:inline-flex;gap:8px;font-weight:700;color:var(--grape);text-underline-offset:4px}
+.ba-frame{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:1400/990;background:var(--card);touch-action:pan-y}
+.ba-frame > img,.ba-before img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(59,58,97,.25);pointer-events:none}
+.ba-handle span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#3B3A61;display:grid;place-items:center;font-weight:900;font-size:18px;box-shadow:0 6px 20px -6px rgba(0,0,0,.4)}
+.ba-tag{position:absolute;bottom:14px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;pointer-events:none}
+.ba-tag-b{left:14px;background:#3B3A61;color:#fff}
+.ba-tag-a{right:14px;background:#FFC53D;color:#3B3A61}
+.ba-frame input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.ba-frame:focus-within .ba-handle span{outline:3px solid var(--grape);outline-offset:2px}
+.others{grid-template-columns:auto minmax(0,560px) !important}
+@media (max-width:860px){.ba{grid-template-columns:1fr;gap:24px;margin-top:64px}.others{grid-template-columns:1fr !important}}
 
 /* audience switching */
 body[data-aud="d"] .r-only, body[data-aud="r"] .d-only{display:none !important}
@@ -464,10 +486,10 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 <div class="facts">
   <ul class="wrap">
-    <li><b>4</b><span>client sites live right now</span></li>
-    <li><b>1</b><span>person who designs, writes and builds</span></li>
-    <li><b>$0</b><span>charged for edits, ever</span></li>
-    <li><b>24 h</b><span>to get your fixed quote</span></li>
+    <li><b>$0</b><span>extra for your edits, on every plan</span></li>
+    <li><b>1 text</b><span>is all it takes to get a change made</span></li>
+    <li><b>Same day</b><span>changes on the Growth plan</span></li>
+    <li><b>Free</b><span>video review of your current site</span></li>
   </ul>
 </div>
 
@@ -580,12 +602,28 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
         <a class="visit" href="https://sellwithsorrell.com" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a>
       </div>
     </article>
+
+    <article class="ba">
+      <div class="ba-copy">
+        <span class="chip tag">Church · before &amp; after</span>
+        <h3>NorthPark Worship Centre</h3>
+        <p>They were on a free template with service times in a list and a day camp that took sign-ups in person on Wednesday nights. Now people can <strong>tune in to Sunday service remotely</strong>, catch up on past sermons, and register for day camp online.</p>
+        <ul class="ba-list">
+          <li>Live-streamed services</li><li>Sermon archive</li><li>Online day-camp registration</li><li>Eight ministry pages</li>
+        </ul>
+        <a class="visit" href="https://northpark-worship-centre.vercel.app" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="ba-frame" id="ba" style="--pos:50%">
+        <img src="img/np-after.jpg" width="1400" height="990" alt="NorthPark Worship Centre's new website with a Watch Live button">
+        <div class="ba-before"><img src="img/np-before.jpg" width="1400" height="990" alt="The church's old website on a free template"></div>
+        <span class="ba-tag ba-tag-b">Before</span><span class="ba-tag ba-tag-a">After</span>
+        <div class="ba-handle" aria-hidden="true"><span>‹ ›</span></div>
+        <label class="skip" for="ba-range">Drag to compare before and after</label>
+        <input type="range" id="ba-range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+      </div>
+    </article>
     <div class="others">
-      <p>More sites I’ve built</p>
-      <a class="mini" href="https://northpark-worship-centre.vercel.app" target="_blank" rel="noopener">
-        <span class="shot"><img src="img/northpark.jpg" width="1200" height="722" alt="NorthPark Worship Centre homepage"></span>
-        <span><b>NorthPark Worship Centre</b><span>A sermon archive and a registration form that replaced paper sign-ups.</span></span>
-      </a>
+      <p>Also built</p>
       <a class="mini" href="https://youbelonghere.studio" target="_blank" rel="noopener">
         <span class="shot"><img src="img/ybh.jpg" width="1200" height="715" alt="You Belong Here Studio online shop"></span>
         <span><b>You Belong Here Studio</b><span>A clothing label that moved from taking orders in DMs to a full online shop.</span></span>
@@ -902,6 +940,11 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
       while(list.children.length>6)list.removeChild(list.lastChild);
     },3600);
   }
+
+
+  // before/after slider
+  var ba=document.getElementById('ba'),bar=document.getElementById('ba-range');
+  if(ba&&bar)bar.addEventListener('input',function(){ba.style.setProperty('--pos',bar.value+'%')});
 
   // billing toggle
   var sw=document.getElementById('annual');
