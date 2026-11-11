@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maya Ritchie UX</title>
-<meta name="description" content="Websites for dentists and realtors, designed, written and built by one person. Unlimited edits on every plan, no hourly billing.">
+<meta name="description" content="Helping local businesses get found, chosen and called. Designed, built and cared for by one person, with unlimited edits on every plan.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Maya Ritchie UX">
-<meta property="og:description" content="Websites for local businesses. Unlimited edits on every plan, no hourly billing, and a free website review.">
+<meta property="og:description" content="Helping local businesses get found, chosen and called. Designed, built and cared for by one person, with unlimited edits on every plan.">
 <!-- Replace with your full domain once it's live, e.g. https://mayaritchie.ca/og-image.jpg -->
 <meta property="og:image" content="/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Maya Ritchie UX: More customers. Zero website headaches.">
+<meta property="og:image:alt" content="Maya Ritchie UX: Helping local businesses get found, chosen and called.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="/og-image.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Ccircle cx='200' cy='200' r='200' fill='%233B3A61'/%3E%3Cg fill='none' stroke='%23fff'%3E%3Ccircle cx='200' cy='200' r='150' stroke-width='18'/%3E%3Ccircle cx='200' cy='155' r='100' stroke-width='10'/%3E%3Ccircle cx='200' cy='245' r='100' stroke-width='10'/%3E%3C/g%3E%3C/svg%3E">
@@ -674,6 +674,228 @@ input[type=range]{accent-color:var(--gold)}
 /* emphasis: clean italic with a fine straight rule */
 .hl,.hl-a,.hl-b,.hl-c{background:none !important;padding:0 !important;font-style:italic;font-weight:500;text-decoration:underline;text-decoration-color:var(--gold-soft);text-decoration-thickness:2px;text-underline-offset:.16em;text-decoration-skip-ink:none}
 
+
+/* request widget replies */
+.req .reply{display:flex;align-items:flex-start;gap:10px;margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--paper);font-size:15px;line-height:1.4;color:var(--ink)}
+.req .me{width:22px;height:22px;border-radius:50%;background:#3B3A61;display:grid;place-items:center;flex:none;margin-top:1px}
+.req .me svg{width:16px;height:16px;color:#fff}
+.reply-t.in{animation:fadein .4s ease}
+@keyframes fadein{from{opacity:.2}to{opacity:1}}
+.typing{display:inline-flex;gap:4px;padding:6px 0}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--soft);animation:blink 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.req .meta{margin-top:4px}
+.q-list{height:430px}
+.foot-tag{font-family:var(--display);font-style:italic;font-size:24px;color:#fff !important;line-height:1.25}
+@media (max-width:700px){.q-list{height:360px}}
+
+
+/* ===== palette: less purple ===== */
+:root{--ink:#22212B;--soft:#5D5C68;--charcoal:#22212B;--sand:#EFE9DD;--navy:#3B3A61}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ink:#F2F1EE;--soft:#B5B3BD;--paper:#141419;--card:#1D1D24;--line:#2E2E38;--sand:#24231F}}
+:root[data-theme="dark"]{--ink:#F2F1EE;--soft:#B5B3BD;--paper:#141419;--card:#1D1D24;--line:#2E2E38;--sand:#24231F}
+.btn-solid{background:var(--charcoal);border-color:var(--charcoal);color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn-solid{background:#F2F1EE;border-color:#F2F1EE;color:#22212B}}
+:root[data-theme="dark"] .btn-solid{background:#F2F1EE;border-color:#F2F1EE;color:#22212B}
+.calc-out{background:var(--charcoal) !important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .calc-out{background:#0E0E12 !important}}
+.proof .proof-grid{background:var(--sand) !important;color:var(--ink);box-shadow:none !important}
+.proof .proof-grid::after{border-color:rgba(168,121,42,.18) !important;box-shadow:0 0 0 60px rgba(168,121,42,.04) !important}
+.proof .q-logo{color:var(--gold) !important}
+.proof .quote figcaption{color:var(--soft)}
+.proof .quote figcaption b{color:var(--ink)}
+.proof .q-av{border-color:var(--gold) !important;color:var(--gold) !important}
+.proof .referral{border-left-color:rgba(34,33,43,.15)}
+.proof .referral .eyebrow{color:var(--gold)}
+.proof .referral p:last-child{color:var(--soft)}
+.proof .ref-big{color:var(--ink)}
+.site-foot{background:#1C1B24 !important}
+.plan.pick{border-color:var(--gold) !important}
+.offer-card .free{background:var(--gold) !important}
+.res-stat b,.facts b,.slider output,.price b{color:var(--ink)}
+.headshot::before{background:var(--sand);opacity:1}
+
+.hero h1{font-size:clamp(44px,5.4vw,74px)}
+@media (max-width:700px){.hero h1{font-size:clamp(36px,10vw,46px)}}
+
+/* ===== warm & friendly palette ===== */
+:root{--ink:#2E2938;--soft:#625C6E;--paper:#FBF8F4;--line:#ECE5DE;--rose:#C9446D;--rose-soft:#FBE8EE;--charcoal:#C9446D;--sand:#FBE8EE;--radius:16px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ink:#F5F1EE;--soft:#BDB5C2;--paper:#1A1720;--card:#231F2A;--line:#352F3D;--rose:#F07FA0;--rose-soft:#3A2431;--sand:#3A2431}}
+:root[data-theme="dark"]{--ink:#F5F1EE;--soft:#BDB5C2;--paper:#1A1720;--card:#231F2A;--line:#352F3D;--rose:#F07FA0;--rose-soft:#3A2431;--sand:#3A2431}
+
+/* friendlier shapes */
+.btn{border-radius:999px}
+.offer-card .free,.plan .badge,.billing .save{border-radius:999px}
+.radios label{border-radius:999px}
+
+/* rose as the friendly action colour */
+.btn-solid{background:var(--rose) !important;border-color:var(--rose) !important;color:#fff !important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn-solid{color:#2E2938 !important}}
+:root[data-theme="dark"] .btn-solid{color:#2E2938 !important}
+.btn-line{border-color:color-mix(in srgb,var(--rose) 45%,transparent)}
+.btn-line:hover{border-color:var(--rose)}
+form .btn,.foot-cta{background:var(--rose) !important;border-color:var(--rose) !important}
+.hl,.hl-a,.hl-b,.hl-c{text-decoration-color:var(--rose) !important}
+.plan.pick{border-color:var(--rose) !important;box-shadow:0 24px 48px -30px rgba(201,68,109,.45)}
+.plan .badge{background:var(--rose) !important}
+.offer-card{border-color:color-mix(in srgb,var(--rose) 35%,var(--line))}
+.offer-card .free{background:var(--rose) !important}
+.offer-card li::before{border-color:var(--rose);color:var(--rose)}
+.f-copy .visit,.plans-cta a{text-decoration-color:var(--rose)}
+.steps .when{border-bottom-color:var(--rose)}
+.hero .assure span::before{color:var(--rose)}
+.q-head .live::before{background:var(--rose)}
+
+/* calculator: soft blush instead of black */
+.calc-out{background:var(--rose-soft) !important;color:var(--ink) !important}
+.calc-out .big{color:var(--rose)}
+.calc-out .big-l,.calc-out small{color:var(--soft) !important}
+.calc-out .bar{background:rgba(201,68,109,.15)}
+.calc-out .bar i{background:var(--rose)}
+.calc-out .vs-row em{color:var(--soft) !important}
+.calc-out .verdict{border-top-color:rgba(201,68,109,.2)}
+.calc-out .verdict strong{color:var(--rose) !important}
+input[type=range]{accent-color:var(--rose)}
+
+/* testimonial: blush, warm */
+.proof .proof-grid{background:var(--rose-soft) !important}
+.proof .proof-grid::after{border-color:rgba(201,68,109,.15) !important;box-shadow:0 0 0 60px rgba(201,68,109,.04) !important}
+.proof .q-logo,.proof .q-av{color:var(--rose) !important;border-color:var(--rose) !important}
+
+/* brand navy for the contact card and footer: warmer than black */
+.contact-card{background:#3B3A61 !important}
+.site-foot{background:#34335A !important}
+.foot-cta{color:#fff !important}
+
+/* soft warm glow in the hero */
+.hero .deco-blob.b1{background:radial-gradient(circle,#FF8FAB,transparent 70%) !important;opacity:.16 !important}
+.hero .deco-blob.b2{background:radial-gradient(circle,#FFC53D,transparent 70%) !important;opacity:.12 !important}
+.headshot::before{background:var(--rose-soft) !important;opacity:1 !important}
+.headshot img{border-radius:var(--radius)}
+
+
+/* ===== accents: purple for actions, gold for details ===== */
+:root{--rose:#4A4878;--rose-soft:#F4EDE1;--sand:#F4EDE1;--accent:#A8792A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--rose:#B9B5F2;--rose-soft:#2A2620;--sand:#2A2620;--accent:#D7B46A}}
+:root[data-theme="dark"]{--rose:#B9B5F2;--rose-soft:#2A2620;--sand:#2A2620;--accent:#D7B46A}
+.hl,.hl-a,.hl-b,.hl-c{text-decoration-color:var(--accent) !important}
+.plan .badge,.offer-card .free{background:var(--accent) !important;color:#fff !important}
+.offer-card li::before{border-color:var(--accent) !important;color:var(--accent) !important}
+.offer-card{border-color:var(--line) !important}
+.calc-out .big,.calc-out .verdict strong{color:var(--accent) !important}
+.calc-out .bar{background:rgba(168,121,42,.16) !important}
+.calc-out .bar i{background:var(--accent) !important}
+.calc-out .verdict{border-top-color:rgba(168,121,42,.25) !important}
+input[type=range]{accent-color:var(--accent)}
+.proof .q-logo,.proof .q-av{color:var(--accent) !important;border-color:var(--accent) !important}
+.proof .proof-grid::after{border-color:rgba(168,121,42,.16) !important;box-shadow:0 0 0 60px rgba(168,121,42,.04) !important}
+.hero .assure span::before,.q-head .live::before{color:var(--accent);background:var(--accent)}
+.hero .assure span::before{background:none}
+.steps .when,.f-copy .visit,.plans-cta a{border-bottom-color:var(--accent);text-decoration-color:var(--accent)}
+.plan.pick{border-color:var(--rose) !important;box-shadow:0 24px 48px -30px rgba(74,72,120,.4) !important}
+.headshot::before{background:var(--sand) !important}
+.hero .deco-blob.b1{background:radial-gradient(circle,#C9A24D,transparent 70%) !important;opacity:.16 !important}
+.hero .deco-blob.b2{background:radial-gradient(circle,#6E5DF0,transparent 70%) !important;opacity:.08 !important}
+
+
+/* ===== royal: deep purple, rich gold, ivory ===== */
+:root{--royal:#33245C;--royal-deep:#241843;--gold:#A57F33;--gold-soft:#C9A452;--accent:#A57F33;--paper:#FBF8F1;--card:#FFFEFB;--line:#E8DFCC;--ink:#261E33;--soft:#5E566B;--rose:#33245C;--rose-soft:#F5EEDF;--sand:#F5EEDF}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--royal:#3A2A68;--royal-deep:#100B1C;--gold:#D9B868;--gold-soft:#D9B868;--accent:#D9B868;--paper:#130E20;--card:#1C1530;--line:#33294A;--ink:#F6F1E6;--soft:#BFB6CC;--rose:#D9B868;--rose-soft:#221A36;--sand:#221A36}}
+:root[data-theme="dark"]{--royal:#3A2A68;--royal-deep:#100B1C;--gold:#D9B868;--gold-soft:#D9B868;--accent:#D9B868;--paper:#130E20;--card:#1C1530;--line:#33294A;--ink:#F6F1E6;--soft:#BFB6CC;--rose:#D9B868;--rose-soft:#221A36;--sand:#221A36}
+
+/* gold leaf gradient used sparingly */
+:root{--leaf:linear-gradient(135deg,#8C6A26 0%,#D8B865 45%,#A57F33 70%,#E3C77E 100%)}
+
+/* eyebrows: small gold diamond */
+.eyebrow::before{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.faq-head .eyebrow::after{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+
+/* buttons: royal purple with a gold hairline */
+.btn-solid{background:var(--royal) !important;border:1px solid var(--royal) !important;color:#FBF6EA !important;box-shadow:none !important}
+.btn-solid:hover{background:var(--royal-deep) !important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn-solid{color:#FBF6EA !important}}
+:root[data-theme="dark"] .btn-solid{color:#FBF6EA !important}
+.btn-line{border-color:var(--gold) !important;color:var(--ink)}
+form .btn,.foot-cta{background:var(--leaf) !important;border:0 !important;color:#241843 !important;text-shadow:0 1px 0 rgba(255,255,255,.35) !important;font-weight:900 !important}
+
+/* logo badge: purple with a gold ring */
+.brand .logo-badge{background:var(--royal);box-shadow:0 0 0 1.5px var(--gold-soft)}
+.brand .logo{color:#F3E3B5}
+
+/* hero glow: gold */
+.hero .deco-blob.b1{background:radial-gradient(circle,#D8B865,transparent 70%) !important;opacity:.2 !important}
+.hero .deco-blob.b2{background:radial-gradient(circle,#33245C,transparent 70%) !important;opacity:.1 !important}
+
+/* calculator: royal panel with gold figures */
+.calc-out{background:var(--royal) !important;color:#FBF6EA !important}
+.calc-out .big{background:var(--leaf);-webkit-background-clip:text;background-clip:text;color:transparent !important}
+.calc-out .big-l,.calc-out small,.calc-out .vs-row em{color:#D7CDE6 !important}
+.calc-out .bar{background:rgba(255,255,255,.12) !important}
+.calc-out .bar i{background:var(--leaf) !important}
+.calc-out .verdict{border-top-color:rgba(201,164,82,.35) !important}
+.calc-out .verdict strong{color:#E3C77E !important}
+
+/* testimonial: ivory with a double gold frame */
+.proof .proof-grid{background:var(--card) !important;border:1px solid var(--gold-soft);outline:1px solid var(--gold-soft);outline-offset:6px}
+.proof .proof-grid::after{display:none}
+
+/* plans */
+.plan.pick{border:1px solid var(--gold) !important;box-shadow:0 0 0 4px var(--card),0 0 0 5px rgba(201,164,82,.45),0 30px 60px -36px rgba(51,36,92,.4) !important}
+.plan .badge,.offer-card .free{background:var(--leaf) !important;color:#241843 !important}
+
+/* offer card + headshot framed in gold */
+.offer-card{border:1px solid var(--gold-soft) !important}
+.headshot::before{background:transparent !important;border:1px solid var(--gold-soft);inset:22px -22px -22px 22px !important}
+
+/* contact + footer: royal purple */
+.contact-card{background:var(--royal) !important;border:1px solid rgba(201,164,82,.45)}
+.contact-card .eyebrow{color:#E3C77E !important}
+.site-foot{background:var(--royal-deep) !important;border-top:1px solid rgba(201,164,82,.4)}
+.foot-col h3{color:#E3C77E}
+.foot-brand svg{color:#F3E3B5}
+
+/* request widget reply badge */
+.req .me{background:var(--royal);box-shadow:0 0 0 1px var(--gold-soft)}
+.req .me svg{color:#F3E3B5}
+
+/* gold rule under section heads on wide screens */
+.sec-head{position:relative;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.steps{border-top:0}
+.pain{border-top-color:var(--gold-soft)}
+
+
+/* ===== refined: remove ornament, keep royal palette ===== */
+:root{--leaf:var(--gold)}
+.eyebrow::before{width:28px;height:1px;transform:none;background:currentColor}
+.faq-head .eyebrow::after{content:none}
+.brand .logo-badge{box-shadow:none !important}
+.brand .logo{color:#fff !important}
+.req .me{box-shadow:none !important}
+.req .me svg{color:#fff !important}
+.foot-brand svg{color:#fff !important}
+.calc-out .big{background:none !important;-webkit-background-clip:border-box;background-clip:border-box;color:#E3C77E !important}
+.calc-out .bar i{background:#C9A452 !important}
+form .btn,.foot-cta{background:var(--gold) !important;color:#fff !important;text-shadow:none !important;font-weight:700 !important}
+.plan .badge,.offer-card .free{background:var(--gold) !important;color:#fff !important}
+.proof .proof-grid{outline:0 !important;border:1px solid var(--line) !important;background:var(--sand) !important}
+.plan.pick{border:1px solid var(--royal) !important;box-shadow:0 24px 48px -32px rgba(51,36,92,.35) !important}
+.headshot::before{border:0 !important;background:var(--sand) !important;inset:22px -22px -22px 22px !important}
+.offer-card{border-color:var(--line) !important}
+.sec-head{border-bottom:0 !important;padding-bottom:0 !important}
+.contact-card{border:0 !important}
+.site-foot{border-top:0 !important}
+
+
+/* ===== gold gradient back; eyebrows without lines ===== */
+:root{--leaf:linear-gradient(135deg,#8C6A26 0%,#D8B865 45%,#A57F33 70%,#E3C77E 100%);--leaf-deep:linear-gradient(135deg,#7A5A1C 0%,#B8913F 50%,#8C6A26 100%)}
+.eyebrow::before,.faq-head .eyebrow::after{content:none !important;display:none !important}
+.eyebrow{gap:0}
+.calc-out .big{background:var(--leaf) !important;-webkit-background-clip:text !important;background-clip:text !important;color:transparent !important}
+.calc-out .bar i{background:var(--leaf) !important}
+.plan .badge,.offer-card .free{background:var(--leaf-deep) !important;color:#fff !important}
+form .btn,.foot-cta{background:var(--leaf-deep) !important;color:#fff !important;font-weight:900 !important;font-size:18px !important}
+
 </style>
 </head>
 <body>
@@ -708,9 +930,9 @@ input[type=range]{accent-color:var(--gold)}
     <div>
       <p class="eyebrow">Websites for local businesses</p>
       <h1 id="h1" style="margin-top:18px">
-        More customers.<br><span class="hl hl-a">Zero</span> website headaches.
+        Helping local businesses get found, chosen and <span class="hl hl-a">called.</span>
       </h1>
-      <p class="lede">Websites that turn visitors into calls and bookings, with unlimited edits and no hourly billing.</p>
+      <p class="lede">Thoughtful websites with unlimited edits and no hourly billing, made by one person who knows your business.</p>
       <div class="ctas">
         <a class="btn btn-solid" href="#review">Get my free website review <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn btn-line" href="#calc">See what it’s worth to you</a>
@@ -720,8 +942,8 @@ input[type=range]{accent-color:var(--gold)}
 
     <div class="queue" aria-label="Example edit requests">
       <div class="q-head">
-        <strong>Edit requests, all included</strong>
-        <span class="live">examples</span>
+        <strong>Edit requests</strong>
+        <span class="live">Examples · all included</span>
       </div>
       <ul class="q-list" id="queue"></ul>
       <div class="q-foot"><span>Text or email me. <b>That’s it.</b></span><span>No tickets, no hourly rate.</span></div>
@@ -946,8 +1168,8 @@ input[type=range]{accent-color:var(--gold)}
   
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">Pricing</p><h2 id="plans-h">Unlimited edits on <span class="hl hl-c">every plan.</span></h2></div>
-      <p class="lede">Plans differ by how fast changes are made and how much growth work is included.</p>
+      <div><p class="eyebrow">Pricing</p><h2 id="plans-h">Your website, always <span class="hl hl-c">up to date.</span></h2></div>
+      <p class="lede">Unlimited edits on every plan. Plans differ by how fast changes are made and how much growth work is included.</p>
     </div>
     <div class="billing">
       <label for="annual" id="annual-l">Pay yearly</label>
@@ -1023,7 +1245,7 @@ input[type=range]{accent-color:var(--gold)}
     </figure>
     <div class="about-copy">
       <p class="eyebrow">Hi, I’m Maya</p>
-      <h2 id="about-h" style="margin-top:14px">You’ll always know who’s working on your site.</h2>
+      <h2 id="about-h" style="margin-top:14px">Thoughtful websites, personally made.</h2>
       <p>I trained in UX/UI at the University of Toronto and come from marketing, with work covering around 2,000 Google Business Profiles. I design for how a site looks, how it’s found, and how accessible it is.</p>
       <p><strong>I work solo, so I’m the only person who will ever work on your site</strong> and your point of contact for everything, from your first review to every change after launch.</p>
       <p class="sig">Maya Ritchie</p>
@@ -1037,7 +1259,8 @@ input[type=range]{accent-color:var(--gold)}
   <div class="wrap">
     <div class="contact-card">
       <div>
-        <h2 id="contact-h">Get your free website review.</h2>
+        <p class="eyebrow" style="color:#C9A24D">Designed, built and cared for by one person</p>
+        <h2 id="contact-h" style="margin-top:14px">Get your free website review.</h2>
         <p class="lede">Send your website. You’ll get a short video within 3 business days. No call, no obligation.</p>
         <div class="direct">
           <span>Or email me directly</span>
@@ -1081,7 +1304,8 @@ input[type=range]{accent-color:var(--gold)}
   <div class="wrap foot-grid">
     <div class="foot-about">
       <a class="foot-brand" href="#top"><svg viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg><b>Maya Ritchie</b></a>
-      <p>Websites for local businesses, designed, written and built by one person. Unlimited edits on every plan, and no hourly billing.</p>
+      <p class="foot-tag">Designed, built and cared for by one person.</p>
+      <p>Websites for local businesses, with unlimited edits on every plan and no hourly billing.</p>
       <a class="btn foot-cta" href="#contact">Get my free website review <span class="arr" aria-hidden="true">→</span></a>
     </div>
     <nav class="foot-col" aria-label="Footer">
@@ -1128,47 +1352,45 @@ input[type=range]{accent-color:var(--gold)}
   }
   ['c-val','c-n'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
 
-  // request queue
+  // request queue: a client asks, Maya replies
   var Q=[
-    ['DC','Dental clinic','Dr. Amira just joined our team! Can we add her to the website? Bio and headshot attached.'],
-    ['CP','Day camp','We’re starting a summer program in July. Can you add it with a sign-up form?'],
-    ['CA','Café','Our new fall menu is ready. Can you swap out the old one?'],
-    ['RE','Realtor','The Elm St house just sold. Can you mark it sold and move it to past listings?'],
-    ['SA','Salon','Someone left a really nice Google review. Can we put it on the homepage?'],
-    ['CO','Contractor','Here are before and after photos from the Hendricks kitchen. Can they go in the gallery?'],
-    ['PT','Physio clinic','We’re direct billing to Sun Life now. Can the insurance page say that?'],
-    ['FL','Florist','Can you add a Mother’s Day banner? Orders close May 8.'],
-    ['DC','Dental clinic','We’re closed Dec 24 to Jan 2. Can you post that somewhere people will see it?'],
-    ['GY','Gym','Jordan is leaving at the end of the month. Can you take him off the trainers page?'],
-    ['CA','Café','We got a patio permit! Can we add “patio open” to the hours?'],
-    ['RE','Realtor','There’s a spelling mistake on my About page. It says “Niagra.”'],
-    ['SA','Salon','Prices are going up $5 on January 1. Here’s the new list.'],
-    ['CO','Contractor','We do decks now too. Can we add that to the services?']
+    ['DC','Dental clinic','Dr. Amira just joined our team! Can we add her to the website? Bio and headshot attached.','Welcome to the team, Dr. Amira! She’s on your Team page now with her bio and photo.'],
+    ['CP','Day camp','We’re starting a summer program in July. Can you add it with a sign-up form?','That sounds like so much fun! I’ve added it to your Programs page, and I’ll send you a quick quote for the sign-up form.'],
+    ['CA','Café','Our new fall menu is ready. Can you swap out the old one?','All set, the fall menu is up! It looks delicious.'],
+    ['RE','Realtor','The Elm St house just sold. Can you mark it sold and move it to past listings?','Congratulations on the sale! It’s marked sold and moved to Past Listings.'],
+    ['SA','Salon','Someone left a really nice Google review. Can we put it on the homepage?','What a lovely review! I’ve added it to your homepage, right under your services.'],
+    ['CO','Contractor','Here are before and after photos from the Hendricks kitchen. Can they go in the gallery?','These turned out beautifully. They’re in your gallery now, labelled before and after.'],
+    ['PT','Physio clinic','We’re direct billing to Sun Life now. Can the insurance page say that?','Great news for your patients! It’s on your insurance page, and I added it to your booking page too.'],
+    ['FL','Florist','Can you add a Mother’s Day banner? Orders close May 8.','Your Mother’s Day banner is live, and I’ve set it to come down on its own after May 8.'],
+    ['DC','Dental clinic','We’re closed Dec 24 to Jan 2. Can you post that somewhere people will see it?','Done, and enjoy the break! The closure notice is up across the site until January 2.'],
+    ['GY','Gym','Jordan is leaving at the end of the month. Can you take him off the trainers page?','Sorry to see him go! I’ll take him off the trainers page on the 31st.'],
+    ['CA','Café','We got a patio permit! Can we add “patio open” to the hours?','Congrats on the patio! “Patio open” is on your hours now.'],
+    ['SA','Salon','Prices are going up $5 on January 1. Here’s the new list.','Thanks for the heads-up! The new prices are set to go live on January 1.'],
+    ['CO','Contractor','We do decks now too. Can we add that to the services?','Love that you’re adding decks! There’s a new Decks section on your services page.']
   ];
-  var tint=['','re','mi','re','','mi','','re','mi'];
-  var times=['1h 40m','3h 05m','52m','2h 18m','4h 10m','1h 12m','38m'];
   var list=document.getElementById('queue');
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function item(r,idx,state,t){
+  var mark='<span class="me" aria-hidden="true"><svg viewBox="0 0 400 400"><use href="#logo"/></svg></span>';
+  function item(r,typing){
     var li=document.createElement('li');li.className='req';
-    li.innerHTML='<span class="av '+tint[idx%3]+'" aria-hidden="true">'+r[0]+'</span><div><p></p><div class="meta"><span>'+r[1]+'</span>'+
-      (state==='done'?'<span class="chip done">✓ Live · done in '+t+'</span>':'<span class="chip work">Working on it</span>')+'</div></div>';
-    li.querySelector('p').textContent='“'+r[2]+'”';
+    li.innerHTML='<span class="av" aria-hidden="true">'+r[0]+'</span><div><p class="ask"></p><div class="meta"><span>'+r[1]+'</span></div>'+
+      '<div class="reply">'+mark+'<span class="reply-t"></span></div></div>';
+    li.querySelector('.ask').textContent='“'+r[2]+'”';
+    var t=li.querySelector('.reply-t');
+    if(typing){t.innerHTML='<span class="typing" aria-label="Maya is typing"><i></i><i></i><i></i></span>';}
+    else{t.textContent=r[3];}
     return li;
   }
-  for(var k=0;k<4;k++)list.appendChild(item(Q[k],k,'done',times[k]));
-  var qi=4;
+  for(var k=0;k<3;k++)list.appendChild(item(Q[k],false));
+  var qi=3;
   if(!reduce){
     setInterval(function(){
-      var idx=qi%Q.length,t=times[qi%times.length];qi++;
-      var li=item(Q[idx],idx,'work');li.classList.add('new');list.insertBefore(li,list.firstChild);
-      setTimeout(function(){var c=li.querySelector('.chip');c.className='chip done';c.textContent='✓ Live · done in '+t;},1600);
-      while(list.children.length>6)list.removeChild(list.lastChild);
-    },3600);
+      var r=Q[qi%Q.length];qi++;
+      var li=item(r,true);li.classList.add('new');list.insertBefore(li,list.firstChild);
+      setTimeout(function(){var t=li.querySelector('.reply-t');t.textContent=r[3];t.classList.add('in');},1700);
+      while(list.children.length>5)list.removeChild(list.lastChild);
+    },4800);
   }
-
-
-
 
   // show the mobile call-to-action once the hero buttons are out of view
   var sticky=document.querySelector('.sticky-cta'),heroCtas=document.querySelector('.hero .ctas'),contact=document.getElementById('contact');
