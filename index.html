@@ -63,9 +63,9 @@ h3{font-family:var(--body);font-size:20px;font-weight:600;letter-spacing:-.01em;
 p{margin:0}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
 .hl{padding:0 .04em .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone;background-repeat:no-repeat;background-position:left bottom}
-.hl-a{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M4 15 C 45 7, 95 5, 135 8 S 186 13, 196 7' fill='none' stroke='%23FFC53D' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M22 19 C 75 13, 125 12, 172 15' fill='none' stroke='%23FFC53D' stroke-width='3' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E");background-size:100% .32em}
-.hl-b{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M3 16 Q 60 11 120 9 T 197 6 L 196 13 Q 140 16 92 19 T 5 23 Z' fill='%23FF8FAB'/%3E%3C/svg%3E");background-size:100% .34em}
-.hl-c{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M3 12 C 30 20, 50 4, 75 12 S 120 20, 145 11 S 185 6, 197 13' fill='none' stroke='%236E5DF0' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:100% .26em}
+.hl-a{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M4 15 C 45 7, 95 5, 135 8 S 186 13, 196 7' fill='none' stroke='%23C9A24D' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M22 19 C 75 13, 125 12, 172 15' fill='none' stroke='%23C9A24D' stroke-width='3' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E");background-size:100% .32em}
+.hl-b{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M3 16 Q 60 11 120 9 T 197 6 L 196 13 Q 140 16 92 19 T 5 23 Z' fill='%23C9A24D'/%3E%3C/svg%3E");background-size:100% .34em}
+.hl-c{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M3 12 C 30 20, 50 4, 75 12 S 120 20, 145 11 S 185 6, 197 13' fill='none' stroke='%23C9A24D' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:100% .26em}
 .eyebrow{font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:.16em;color:var(--soft);text-transform:uppercase}
 .lede{font-size:20px;line-height:1.6;color:var(--soft);max-width:54ch}
 .skip{position:absolute;left:-999px}
@@ -279,7 +279,8 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .radios label{padding:10px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);cursor:pointer;font-weight:500}
 .radios input:checked + label{background:var(--mark);color:#3B3A61;border-color:var(--mark)}
 .radios input:focus-visible + label{outline:3px solid var(--mark);outline-offset:2px}
-form .btn{grid-column:1/-1;justify-content:center;background:var(--mark);color:#3B3A61;border-color:var(--mark)}
+form .btn{grid-column:1/-1;justify-content:center;background:linear-gradient(180deg,#C48400,#A86F00);color:#fff;border-color:#A86F00;font-size:19px;font-weight:900;text-shadow:0 1px 1px rgba(0,0,0,.25);box-shadow:0 10px 24px -10px rgba(168,111,0,.7)}
+.btn-gold:hover,form .btn:hover,.foot-cta:hover{filter:brightness(1.08)}
 .form-msg{grid-column:1/-1;font-size:14px;min-height:22px;color:#E6E5F5}
 @media (max-width:860px){.contact-card{grid-template-columns:1fr;padding:36px 24px;gap:36px}form{grid-template-columns:1fr}}
 
@@ -348,7 +349,7 @@ form .btn{grid-column:1/-1;justify-content:center;background:var(--mark);color:#
 .foot-brand svg{width:48px;height:48px;color:#fff}
 .foot-brand b{font-family:var(--script);font-weight:400;font-size:38px;line-height:1}
 .foot-about p{margin-top:18px;max-width:40ch;color:#CFCEE6}
-.foot-cta{margin-top:24px;background:var(--mark);color:#3B3A61;border-color:var(--mark)}
+.foot-cta{margin-top:24px;background:linear-gradient(180deg,#C48400,#A86F00);color:#fff;border-color:#A86F00;font-size:19px;font-weight:900;text-shadow:0 1px 1px rgba(0,0,0,.25);box-shadow:0 10px 24px -10px rgba(168,111,0,.7)}
 .foot-col{display:flex;flex-direction:column;gap:10px}
 .foot-col h3{font-family:var(--body);font-size:13px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px}
 .foot-col a{color:#E6E5F5;text-decoration:none}
@@ -393,7 +394,7 @@ body[data-aud="d"] .r-only, body[data-aud="r"] .d-only{display:none !important}
 
 .hero h1{margin-top:26px}
 .hero .assure{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:16px;color:var(--soft)}
-.hero .assure span::before{content:"✓";color:var(--go);font-weight:900;margin-right:6px}
+.hero .assure span::before{content:"✓";color:var(--gold);font-weight:900;margin-right:6px}
 
 /* problem */
 .problem{background:linear-gradient(to bottom,transparent,var(--card) 200px,var(--card) calc(100% - 200px),transparent)}
@@ -465,6 +466,204 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   footer{padding-bottom:96px}
 }
 
+
+/* ===== premium layer ===== */
+:root{--gold:#A8792A;--gold-soft:#C9A24D;--paper:#F5F4F1;--line:#E2E0DA;--radius:10px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--gold:#D7B46A;--gold-soft:#D7B46A;--paper:#17162B;--line:#302F4F}}
+:root[data-theme="dark"]{--gold:#D7B46A;--gold-soft:#D7B46A;--paper:#17162B;--line:#302F4F}
+
+body{letter-spacing:.005em}
+h1,h2,h3{font-weight:600}
+h2{font-size:clamp(38px,4.8vw,58px);letter-spacing:-.015em;line-height:1.04}
+.hero h1{font-size:clamp(50px,6.4vw,88px);font-weight:600;letter-spacing:-.02em;line-height:1}
+.eyebrow{font-size:12.5px;letter-spacing:.24em;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.faq-head .eyebrow{justify-content:center}
+.sec-head h2{margin-top:16px}
+section{padding:112px 0}
+.hero{padding:72px 0 120px}
+
+/* buttons: tailored, not bubbly */
+.btn{border-radius:6px;padding:16px 26px;font-weight:700;letter-spacing:.02em}
+.btn-line{border-color:color-mix(in srgb,var(--ink) 35%,transparent)}
+.btn-line:hover{border-color:var(--ink);background:transparent}
+.btn:hover{transform:none}
+.nav .btn{padding:12px 18px}
+form .btn,.foot-cta{background:var(--gold) !important;border-color:var(--gold) !important;text-shadow:none !important;box-shadow:none !important;font-size:17px !important;color:#fff !important}
+form .btn:hover,.foot-cta:hover{filter:brightness(1.07)}
+
+/* quieter backgrounds */
+.hero .deco-blob.b1{background:radial-gradient(circle,#C9A24D,transparent 70%);opacity:.14;filter:blur(40px)}
+.hero .deco-blob.b2{background:radial-gradient(circle,#3B3A61,transparent 70%);opacity:.08;filter:blur(40px)}
+.deco-rings{color:var(--ink);opacity:.035 !important}
+
+/* cards: thin lines, small radius, little shadow */
+.queue,.pain,.calc,.offer-card,.shot,.res,.plan,.bucket,.facts ul.wrap,.contact-card,.proof .proof-grid,.headshot img{border-radius:var(--radius) !important}
+.queue,.calc,.facts ul.wrap,.plan.pick{box-shadow:0 1px 0 rgba(59,58,97,.04),0 24px 48px -32px rgba(59,58,97,.35)}
+.pain,.res,.plan,.bucket{box-shadow:none}
+.pain{background:transparent;border:0;border-top:1px solid var(--ink);border-radius:0 !important;padding:24px 0 0}
+.pain .cost{color:var(--gold);border-top:0;padding-top:8px;font-family:var(--display);font-style:italic;font-weight:600;font-size:21px;line-height:1.25;letter-spacing:0;text-transform:none}
+.pains{gap:40px}
+
+/* stats strip */
+.facts b{color:var(--ink);font-family:var(--display);font-weight:600;font-size:38px;letter-spacing:-.01em}
+.facts li{padding-left:20px;border-left:1px solid var(--line)}
+.facts li:first-child{border-left:0;padding-left:0}
+
+/* request queue */
+.av,.av.re,.av.mi{background:transparent;border:1px solid var(--line);color:var(--ink);font-weight:700;font-size:12px;letter-spacing:.06em}
+.chip.done{background:transparent;color:var(--gold);padding-left:0;font-weight:700}
+.q-head .live{color:var(--soft)}
+.q-head .live::before{background:var(--gold);animation:none}
+
+/* calculator */
+.slider output{color:var(--ink);font-family:var(--display);font-weight:600;font-size:30px}
+input[type=range]{accent-color:var(--gold)}
+.bar i{background:var(--gold-soft)}
+.calc-out .verdict strong{color:var(--gold-soft)}
+
+/* review offer */
+.offer-card{border:1px solid var(--line);background:var(--card);padding:40px}
+.offer-card .free{background:var(--ink);color:#fff;letter-spacing:.2em;font-size:11px;border-radius:4px}
+.offer-card li::before{background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:var(--display);font-weight:600;font-size:18px}
+
+/* work */
+.chip.tag{border:0;padding:0;color:var(--gold);font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;font-family:var(--body)}
+.ba-list{gap:0;margin-top:18px}
+.ba-list li{background:transparent;border-radius:0;padding:0 14px 0 0;margin:0 14px 6px 0;border-right:1px solid var(--line);font-weight:500;color:var(--soft);font-size:15.5px}
+.ba-list li:last-child{border-right:0}
+.f-copy .visit,.ba-copy .visit,.plans-cta a{color:var(--ink);text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:6px}
+.shot{box-shadow:0 30px 60px -40px rgba(59,58,97,.45)}
+.shot:hover{transform:translateY(-3px)}
+
+/* testimonial */
+.q-logo{width:52px;height:52px}
+.quote blockquote{font-weight:500;font-style:italic}
+.ref-big{font-weight:600}
+.q-av{background:transparent !important;border:1px solid rgba(255,255,255,.4);color:#fff !important}
+
+/* research */
+.res{border:1px solid var(--line)}
+.res-role{color:var(--gold)}
+.res-stat{background:transparent;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:14px 0}
+.res-stat b{color:var(--ink);font-family:var(--display);font-weight:600;font-size:34px}
+
+/* process */
+.steps{border-top:1px solid var(--ink)}
+.steps li::before{color:var(--gold);font-family:var(--display);font-size:22px;font-weight:600}
+.steps .when{border-bottom:1px solid var(--gold);color:var(--soft);font-weight:700;letter-spacing:.04em}
+
+/* plans */
+.plan{border:1px solid var(--line);background:var(--card)}
+.plan.pick{border:1px solid var(--ink)}
+.plan .badge{background:var(--gold);color:#fff;border-radius:4px;letter-spacing:.18em;text-transform:uppercase;font-size:11px;font-weight:700}
+.price b{font-family:var(--display);font-weight:600;font-size:62px}
+.plan li::before{background:none !important;box-shadow:none !important;content:"—";color:var(--gold);width:auto;height:auto;margin-top:0;font-weight:700}
+.plan li.plus::before{content:"+"}
+.speed{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:14px 0}
+.speed svg{color:var(--gold)}
+.switch{border-color:var(--ink);border-radius:999px}
+.switch::after{background:var(--ink)}
+.billing .save{background:transparent;border:1px solid var(--gold);color:var(--gold);border-radius:4px;letter-spacing:.08em}
+
+/* edits */
+.bucket{background:var(--card);border:1px solid var(--line)}
+.bucket.free{background:var(--card);border-top:2px solid var(--gold)}
+.bucket ul{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.bucket li{background:transparent !important;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:11px 0}
+.bucket h3 small{letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+
+/* about + contact */
+.headshot::before{background:var(--gold);opacity:.18;border-radius:var(--radius)}
+.contact-card{border-radius:var(--radius)}
+.radios label{border-radius:6px}
+
+@media (max-width:760px){.facts li{border-left:0;padding-left:0}.bucket ul{gap:0 16px}.bucket li{font-size:15px}}
+@media (max-width:360px){.bucket ul{grid-template-columns:1fr}}
+
+
+/* ===== mobile ===== */
+.nav-cta .short{display:none}
+@media (max-width:700px){
+  body{font-size:17px}
+  section{padding:64px 0}
+  .hero{padding:32px 0 72px}
+  .wrap{width:calc(100% - 40px)}
+  .nav{padding:12px 0}
+  .brand b{font-size:28px}
+  .brand .logo-badge{width:38px;height:38px}
+  .brand .logo{width:28px;height:28px}
+  .nav .btn{padding:10px 14px;font-size:14px}
+  .nav-cta .full{display:none}.nav-cta .short{display:inline}
+  .brand b,.nav .btn{white-space:nowrap}
+  .hero h1{font-size:clamp(40px,11.5vw,52px)}
+  .hero .lede{font-size:18px;margin-top:18px}
+  .hero .ctas{flex-direction:column;gap:10px;margin-top:26px}
+  .hero .ctas .btn{width:100%;justify-content:center}
+  .hero .assure{gap:6px 14px;font-size:15px}
+  .q-list{height:300px}
+  .q-foot{font-size:13.5px}
+  .facts{margin-top:-36px}
+  .facts ul.wrap{grid-template-columns:1fr 1fr;gap:22px 18px;padding:22px !important}
+  .facts li{border:0 !important;padding:0 !important}
+  .facts b{font-size:30px}
+  .facts span{font-size:14.5px}
+  h2{font-size:clamp(32px,9vw,40px)}
+  .sec-head{margin-bottom:32px;gap:14px}
+  .lede{font-size:18px}
+  .pains{gap:28px}
+  .pain .cost{font-size:19px}
+  .calc-in,.calc-out{padding:24px 20px}
+  .calc-out .big{font-size:46px}
+  .slider label{font-size:16.5px}
+  .slider output{font-size:26px}
+  .vs-row{grid-template-columns:78px 1fr auto;gap:10px;font-size:14.5px}
+  .offer-grid{gap:44px}
+  .offer-card{padding:30px 20px 24px}
+  .offer-card .btn{width:100%;justify-content:center;white-space:nowrap}
+  .case + .case{margin-top:56px}
+  .case .shot,.case .f-copy{min-width:0}
+  .f-copy h3{font-size:32px}
+  .case-line{font-size:17px}
+  .others{margin-top:48px;gap:16px}
+  .proof{padding:8px 0}
+  .proof .proof-grid{padding:36px 22px}
+  .quote blockquote{font-size:26px}
+  .ref-big{font-size:25px}
+  .res-grid{gap:18px}
+  .res h3{font-size:27px}
+  .steps{gap:0}
+  .steps li{padding:22px 0 20px;border-bottom:1px solid var(--line)}
+  .steps li::before{margin-bottom:8px}
+  .plans{gap:24px}
+  .plan{padding:26px 22px}
+  .price b{font-size:52px}
+  .plans-note{gap:12px;font-size:15.5px}
+  .bucket{padding:24px 20px}
+  .about-grid{gap:36px}
+  .headshot{max-width:none}
+  .headshot::before{inset:16px -12px -12px 16px}
+  .about-copy p{font-size:17.5px}
+  .contact{padding-bottom:56px}
+  .contact-card{padding:30px 20px;gap:28px}
+  .contact-card h2{font-size:34px}
+  form .btn{white-space:nowrap}
+  .faq summary{font-size:17.5px;padding:18px 0}
+  .faq details p{font-size:16.5px}
+  .sticky-cta{left:12px;right:12px;bottom:12px;padding:15px 18px;transform:translateY(140%);transition:transform .3s ease}
+  .sticky-cta.show{transform:none}
+  .site-foot{padding-top:52px}
+  .deco-rings{width:420px;height:420px}
+}
+@media (max-width:380px){
+  .facts ul.wrap{grid-template-columns:1fr}
+  .hero h1{font-size:38px}
+}
+
+
+/* emphasis: clean italic with a fine straight rule */
+.hl,.hl-a,.hl-b,.hl-c{background:none !important;padding:0 !important;font-style:italic;font-weight:500;text-decoration:underline;text-decoration-color:var(--gold-soft);text-decoration-thickness:2px;text-underline-offset:.16em;text-decoration-skip-ink:none}
+
 </style>
 </head>
 <body>
@@ -488,7 +687,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
-    <a class="btn btn-solid" href="#review">Free website review</a>
+    <a class="btn btn-solid nav-cta" href="#review"><span class="full">Free website review</span><span class="short">Free review</span></a>
   </div>
 </header>
 
@@ -533,23 +732,22 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <svg class="deco deco-rings" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="prob-h">Where businesses lose customers online</h2>
+      <div><p class="eyebrow">Why sites underperform</p><h2 id="prob-h">Where businesses lose customers online</h2></div>
       <p class="lede">People decide who to call in minutes, usually on their phone. These three things send them elsewhere.</p>
     </div>
     <div class="pains">
-      <article class="pain"><h3>It’s hard to get in touch</h3><p>Buried buttons, long forms, or phone-only contact during business hours.</p><p class="cost">Cost: the customers who were ready to buy</p></article>
-      <article class="pain"><h3>The details are out of date</h3><p>Old hours, old prices or old staff make visitors question everything else.</p><p class="cost">Cost: trust, and time spent answering calls</p></article>
-      <article class="pain"><h3>You don’t show up in “near me” searches</h3><p>No service pages and a neglected Google profile mean competitors appear first.</p><p class="cost">Cost: your most valuable work</p></article>
+      <article class="pain"><h3>It’s hard to get in touch</h3><p>Buried buttons, long forms, or phone-only contact during business hours.</p><p class="cost">Most visitors won’t try twice.</p></article>
+      <article class="pain"><h3>The details are out of date</h3><p>Old hours, old prices or old staff make visitors question everything else.</p><p class="cost">Old information reads like a business that’s stopped trying.</p></article>
+      <article class="pain"><h3>You don’t show up in “near me” searches</h3><p>No service pages and a neglected Google profile mean competitors appear first.</p><p class="cost">If you’re not on the map, you’re not in the running.</p></article>
     </div>
   </div>
 </section>
 
 
 <section id="calc" aria-labelledby="calc-h">
-  <span class="deco deco-dots" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="calc-h">What’s one more customer worth to you?</h2>
+      <div><p class="eyebrow">The return</p><h2 id="calc-h">What’s one more customer worth to you?</h2></div>
       <p class="lede">Adjust the sliders to your business and see what a plan returns.</p>
     </div>
     <div class="calc">
@@ -583,7 +781,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 </section>
 
 <section class="offer" id="review" aria-labelledby="rev-h">
-  <span class="deco deco-blob" aria-hidden="true"></span>
+  
   <div class="wrap offer-grid">
     <div>
       <p class="eyebrow">Free, and no call required</p>
@@ -607,7 +805,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   <svg class="deco deco-rings" viewBox="0 0 400 400" aria-hidden="true"><use href="#logo"/></svg>
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="work-h">Real sites, live today.</h2>
+      <div><p class="eyebrow">Selected work</p><h2 id="work-h">Real sites, live today.</h2></div>
       <p class="lede">Every site is live. Click a screenshot to visit it.</p>
     </div>
     <article class="case">
@@ -675,10 +873,9 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   </div>
 </section>
 <section class="research" id="research" aria-labelledby="res-h">
-  <span class="deco deco-dots" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="res-h">The research behind the work.</h2>
+      <div><p class="eyebrow">UX research</p><h2 id="res-h">The research behind the work.</h2></div>
       <p class="lede">Team projects from my UX/UI training at the University of Toronto.</p>
     </div>
     <div class="res-grid">
@@ -723,7 +920,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section id="how" aria-labelledby="how-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="how-h">From review to launch.</h2>
+      <div><p class="eyebrow">Process</p><h2 id="how-h">From review to launch.</h2></div>
       <p class="lede">Four steps, no jargon.</p>
     </div>
     <ol class="steps">
@@ -736,10 +933,10 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 </section>
 
 <section id="plans" style="padding-top:0" aria-labelledby="plans-h">
-  <span class="deco deco-blob" aria-hidden="true"></span>
+  
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="plans-h">Unlimited edits on <span class="hl hl-c">every plan.</span></h2>
+      <div><p class="eyebrow">Pricing</p><h2 id="plans-h">Unlimited edits on <span class="hl hl-c">every plan.</span></h2></div>
       <p class="lede">Plans differ by how fast changes are made and how much growth work is included.</p>
     </div>
     <div class="billing">
@@ -786,7 +983,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 <section id="edits" style="padding-top:0" aria-labelledby="edits-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="edits-h">So what counts as an edit?</h2>
+      <div><p class="eyebrow">What’s included</p><h2 id="edits-h">So what counts as an edit?</h2></div>
       <p class="lede">Changes to existing content are free. New additions are quoted first.</p>
     </div>
     <div class="edits-grid">
@@ -856,7 +1053,7 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
 
 <section id="faq" aria-labelledby="faq-h">
   <div class="wrap">
-    <div class="faq-head"><h2 id="faq-h">Questions people usually ask.</h2></div>
+    <div class="faq-head"><p class="eyebrow">FAQ</p><h2 id="faq-h">Questions people usually ask.</h2></div>
     <div class="faq">
       <details open><summary>Is the review really free?</summary><p>Yes. You get the video and the list of fixes whether or not we ever work together. If you’d like me to make the changes, I’ll send a fixed quote.</p></details>
       <details><summary>Are edits really unlimited?</summary><p>Yes. Any change to what’s already on your site is included, as often as you need it. Your plan decides how quickly it’s done: within five business days on Essentials, one business day on Care, and the same day on Growth.</p></details>
@@ -961,6 +1158,16 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--grape);height:28
   }
 
 
+
+
+  // show the mobile call-to-action once the hero buttons are out of view
+  var sticky=document.querySelector('.sticky-cta'),heroCtas=document.querySelector('.hero .ctas'),contact=document.getElementById('contact');
+  if(sticky&&heroCtas&&'IntersectionObserver' in window){
+    var pastHero=false,atContact=false;
+    var upd=function(){sticky.classList.toggle('show',pastHero&&!atContact)};
+    new IntersectionObserver(function(e){pastHero=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;upd()}).observe(heroCtas);
+    new IntersectionObserver(function(e){atContact=e[0].isIntersecting;upd()}).observe(contact);
+  }else if(sticky){sticky.classList.add('show')}
 
   // billing toggle
   var sw=document.getElementById('annual');
