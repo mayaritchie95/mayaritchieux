@@ -18,7 +18,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Ccircle cx='200' cy='200' r='200' fill='%233B3A61'/%3E%3Cg fill='none' stroke='%23fff'%3E%3Ccircle cx='200' cy='200' r='150' stroke-width='18'/%3E%3Ccircle cx='200' cy='155' r='100' stroke-width='10'/%3E%3Ccircle cx='200' cy='245' r='100' stroke-width='10'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600;700&family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 
 /* Layout idea: a working studio. The hero is a live queue of edit requests being finished, because free edits are the promise. Everything else stays quiet and editorial; the highlighter is the one loud thing. */
@@ -901,6 +901,38 @@ form .btn,.foot-cta{background:var(--leaf-deep) !important;color:#fff !important
 .pain .cost{font-family:var(--body) !important;font-style:normal !important;font-weight:700 !important;font-size:16.5px !important;line-height:1.45 !important;color:var(--royal) !important;background:var(--sand);padding:12px 16px !important;border-radius:12px;margin-top:auto}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pain .cost{color:var(--gold) !important}}
 :root[data-theme="dark"] .pain .cost{color:var(--gold) !important}
+
+
+/* ===== type system: Fraunces headings + Plus Jakarta Sans text ===== */
+:root{--display:"Fraunces","Iowan Old Style",Georgia,serif;--body:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;--mono:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif}
+body{font-family:var(--body);font-size:17.5px;line-height:1.65;letter-spacing:0}
+h1,h2{font-family:var(--display);font-weight:560;font-optical-sizing:auto;letter-spacing:-.02em;line-height:1.06}
+.hero h1{font-size:clamp(42px,5vw,66px) !important;line-height:1.04}
+h2{font-size:clamp(34px,4vw,50px) !important}
+h3{font-family:var(--body);font-weight:700;letter-spacing:-.01em}
+.f-copy h3,.res h3,.plan h3,.ba-copy h3{font-family:var(--display) !important;font-weight:560 !important;letter-spacing:-.015em}
+.f-copy h3{font-size:clamp(28px,3vw,36px) !important}
+.res h3{font-size:26px !important}
+.plan h3{font-size:28px !important}
+.hl,.hl-a,.hl-b,.hl-c{font-style:italic;font-weight:480 !important}
+/* one font for all numbers */
+.facts b,.price b,.slider output,.res-stat b,.calc-out .big,.steps li::before{font-family:var(--display) !important;font-weight:600 !important;letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+.facts b{font-size:34px !important}
+.price b{font-size:56px !important}
+.calc-out .big{font-size:clamp(46px,5vw,62px) !important}
+/* labels */
+.eyebrow{font-family:var(--body);font-weight:700;font-size:12px !important;letter-spacing:.18em}
+.res-role,.chip.tag{font-family:var(--body);letter-spacing:.16em}
+.lede{font-size:19px}
+.quote blockquote{font-family:var(--display);font-weight:450;font-style:italic;letter-spacing:-.01em}
+.ref-big{font-family:var(--display);font-weight:560}
+.pain .cost{font-family:var(--body) !important;font-weight:700 !important}
+.faq summary{font-family:var(--body);font-weight:700}
+/* script only for the name */
+.brand b{font-family:var(--script);font-size:32px}
+.about-copy .sig{font-family:var(--script)}
+.foot-tag{font-family:var(--display) !important;font-weight:450}
+@media (max-width:700px){.hero h1{font-size:clamp(34px,9.4vw,42px) !important}h2{font-size:clamp(30px,8.2vw,36px) !important}body{font-size:16.5px}}
 
 </style>
 </head>
