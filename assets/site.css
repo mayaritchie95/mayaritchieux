@@ -1244,3 +1244,31 @@ html.live-on main > section > .mark{visibility:hidden}
 .hub-meta{display:inline-flex;align-self:flex-start;padding:8px 14px;border-radius:999px;background:rgba(42,22,72,.06);transition:background .25s,color .25s}
 .hub-card:hover .hub-meta{background:var(--royal);color:#fff}
 body::after{display:none !important}
+/* console header: the badge is a centred circle, not a flex row */
+.c-head .badge-logo{display:grid !important;place-items:center;gap:0 !important;padding:0}
+.c-head .badge-logo svg{margin:0}
+/* conversation shows the latest messages; older ones fade out at the top instead of being cut off at the bottom */
+.thread{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 34px,#000 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 34px,#000 100%);scrollbar-width:none;padding-bottom:14px}
+.thread::-webkit-scrollbar{display:none}
+/* billing terms on every plan */
+.term{margin-top:10px !important;text-align:center;font-size:13px;color:var(--soft) !important}
+.dark .term{color:#CFC6DE !important}
+.billing-row{flex-direction:column;align-items:center;gap:10px}
+.bill-note{font-size:14px;color:var(--soft);text-align:center;max-width:60ch;margin:0}
+.dark .bill-note{color:#D9D0E8}
+.plan .price-sub{min-height:1.4em}
+/* hero service area */
+.hero .area{margin-top:14px;font-size:14.5px;color:#CFC6DE}
+.hero .area a{color:#E3C77E;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(227,199,126,.5);white-space:nowrap}
+/* mid-page call to action on About */
+.mid-cta{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:44px;text-align:center}
+.mid-cta p{width:100%;margin:0 0 4px;font-weight:700;font-size:18px}
+.dark .mid-cta p{color:#fff}
+/* guide next steps */
+.practice{margin-top:40px;padding:24px 26px;border-radius:18px;background:linear-gradient(135deg,#F6EEDD,#F1E5CC);border:1px solid #E2CFA2}
+.practice b{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.practice ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.practice li{margin:0 !important}
+.practice li::before{content:none !important}
+.practice a{color:var(--royal);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(42,22,72,.2)}
+.practice a:hover{border-color:var(--royal)}

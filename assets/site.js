@@ -25,6 +25,8 @@
   /* "Send me an edit" console */
   var thread=$('#thread');
   if(thread){
+    var toEnd=function(){var b=thread.style.scrollBehavior;thread.style.scrollBehavior='auto';thread.scrollTop=thread.scrollHeight;thread.style.scrollBehavior=b;};
+    toEnd();addEventListener('load',toEnd);addEventListener('resize',toEnd);
     var input=$('#c-in'),busy=false,fi=0,qi=0;
     var preset={
       hours:['We’re closed Dec 24 to Jan 2. Can you post that?','Done, and enjoy the break! The closure notice is up across the site until January 2.','free'],
@@ -391,16 +393,21 @@
     if(Object.keys(keep).length)store.set('mr-src',JSON.stringify(keep));
     if(!store.get('mr-landing'))store.set('mr-landing',location.pathname+(document.referrer?' from '+document.referrer:''));})();
 
-  /* one gentle nudge on desktop when someone heads for the address bar */
+  /* one gentle pop-up per visit */
   var nudge=$('#nudge');
-  if(nudge&&fine&&!$('#audit-app')&&!store.get('mr-nudged')){
-    var armed=false;setTimeout(function(){armed=true},12000);
+  if(nudge&&!$('#audit-app')&&!store.get('mr-nudged')){
     var close=function(){nudge.hidden=true;document.removeEventListener('keydown',onEsc)};
     var onEsc=function(e){if(e.key==='Escape')close()};
-    document.addEventListener('mouseout',function(e){
-      if(!armed||e.relatedTarget||e.clientY>8||store.get('mr-nudged'))return;
-      store.set('mr-nudged','1');nudge.hidden=false;document.addEventListener('keydown',onEsc);var b=$('.btn',nudge);if(b)b.focus();
-    });
+    var show=function(){
+      if(store.get('mr-nudged'))return;
+      /* never interrupt someone who is typing in a form */
+      var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)){setTimeout(show,5000);return;}
+      store.set('mr-nudged','1');nudge.hidden=false;document.addEventListener('keydown',onEsc);var b=$('.btn',nudge);if(b)b.focus({preventScroll:true});
+    };
+    /* once per visit: 15 seconds in, or sooner on desktop if someone heads for the address bar */
+    setTimeout(show,15000);
+    if(fine){var armed=false;setTimeout(function(){armed=true},6000);
+      document.addEventListener('mouseout',function(e){if(armed&&!e.relatedTarget&&e.clientY<=8)show();});}
     $$('[data-close]',nudge).forEach(function(b){b.addEventListener('click',close)});
   }
 
