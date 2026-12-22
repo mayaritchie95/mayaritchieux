@@ -1220,3 +1220,6 @@ html.live-on{background:#F1E9DA}html.live-on body{background:transparent !import
 @media (max-width:700px){.calc .preset-row{margin:0;padding:2px 0 8px}}
 .calc-in,.presets{min-width:0;max-width:100%}.presets{display:grid;grid-template-columns:minmax(0,1fr)}.preset-row{max-width:100%}
 canvas.live-layer{transition:none}
+/* light sections become windows onto the champagne silk too */
+html.live-on main > section:not(.dark):not(.hero):not(.page-hero){background:transparent !important}
+html.live-on main > section > .mark{visibility:hidden}
