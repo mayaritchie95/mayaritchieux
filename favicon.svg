@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><circle cx="200" cy="200" r="200" fill="#33245C"/><g transform="translate(40 40) scale(.8)" color="#ffffff" fill="none" stroke="#ffffff">
+    <g fill="none" stroke="currentColor" stroke-width="2.2"><line x1="40" y1="200" x2="360" y2="200"/><line x1="200" y1="140" x2="200" y2="260"/></g>
+    <circle cx="200" cy="200" r="160" fill="none" stroke="currentColor" stroke-width="9"/>
+    <g fill="none" stroke="currentColor" stroke-width="3.4"><circle cx="200" cy="150" r="110"/><circle cx="200" cy="250" r="110"/><circle cx="200" cy="200" r="60" stroke-width="2.8"/></g>
+    <g fill="currentColor"><circle cx="102" cy="200" r="7"/><circle cx="140" cy="200" r="7"/><circle cx="200" cy="200" r="7"/><circle cx="260" cy="200" r="7"/><circle cx="298" cy="200" r="7"/><circle cx="200" cy="140" r="7"/><circle cx="200" cy="260" r="7"/></g>
+  </g></svg>
