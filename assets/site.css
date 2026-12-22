@@ -1223,3 +1223,24 @@ canvas.live-layer{transition:none}
 /* light sections become windows onto the champagne silk too */
 html.live-on main > section:not(.dark):not(.hero):not(.page-hero){background:transparent !important}
 html.live-on main > section > .mark{visibility:hidden}
+
+/* headings without side text sit alone, no empty column */
+.head.solo{grid-template-columns:1fr}
+/* yearly billing: its own centred control between the plan finder and the plans */
+.billing-row{display:flex;justify-content:center;margin:26px 0 30px}
+.billing-row .billing{margin:0;gap:14px;padding:10px 18px;border-radius:999px;background:rgba(255,252,246,.92);border:1px solid #E2CFA2;box-shadow:0 14px 30px -22px rgba(42,22,72,.5)}
+.bill-opt{font-weight:700;font-size:15px;color:var(--soft);cursor:pointer;transition:color .2s}
+.bill-opt.on{color:var(--ink)}
+.picker{flex-wrap:nowrap}
+@media (max-width:860px){.picker{flex-wrap:wrap}}
+
+/* resource cards: gold icon tiles and livelier hover */
+.hub-ic{width:54px;height:54px;border-radius:16px;background:var(--leaf);color:#2A1648;box-shadow:0 10px 22px -12px rgba(140,106,38,.8);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.hub-ic svg{width:26px;height:26px}
+.hub-card{overflow:hidden}
+.hub-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--leaf);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hub-card:hover::before,.hub-card:focus-visible::before{transform:scaleX(1)}
+.hub-card:hover .hub-ic{transform:translateY(-3px) rotate(-6deg) scale(1.06)}
+.hub-meta{display:inline-flex;align-self:flex-start;padding:8px 14px;border-radius:999px;background:rgba(42,22,72,.06);transition:background .25s,color .25s}
+.hub-card:hover .hub-meta{background:var(--royal);color:#fff}
+body::after{display:none !important}

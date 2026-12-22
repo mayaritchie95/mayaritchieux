@@ -124,7 +124,10 @@
       $$('[data-unit]').forEach(function(s){s.textContent=y?'/ year':'/ month'});
       $$('.price-sub').forEach(function(p){p.textContent=y?p.dataset.y:(p.dataset.m||'\u00a0')});
     });
-    $('#annual-l').addEventListener('click',function(e){e.preventDefault();an.click();});
+    var bm=$('#bill-m'),by=$('#bill-y'),mark=function(){var y=an.getAttribute('aria-checked')==='true';if(bm)bm.classList.toggle('on',!y);if(by)by.classList.toggle('on',y);};
+    an.addEventListener('click',mark);mark();
+    if(bm)bm.addEventListener('click',function(){if(an.getAttribute('aria-checked')==='true')an.click();});
+    if(by)by.addEventListener('click',function(){if(an.getAttribute('aria-checked')!=='true')an.click();});
   }
   var PICK={Launch:'A brand new website',Signature:'A brand new website',Bespoke:'A brand new website',Hosting:'Keeping my website online, on a budget','Hosting Only':'Keeping my website online, on a budget',Essentials:'Keeping my website online, on a budget',Care:'Keeping my website up to date',Growth:'Getting more customers online',Custom:'Adding something new, like booking or a shop'};
   $$('[data-pick]').forEach(function(a){a.addEventListener('click',function(){store.set('mr-plan',a.dataset.pick);});});
@@ -326,7 +329,7 @@
       if(pct>=80){title='Your Website Is Working for You';msg='You’re ahead of most local businesses. The next step is growth: more content, local SEO and tracking what brings customers in.';plan='Growth';}
       else if(pct>=55){title='Solid, With Room to Grow';msg='Your site does the basics, but slow updates or a clunky phone experience are likely costing you customers.';plan='Care';}
       else if(pct>=30){title='Your Website Is Holding You Back';msg='Visitors are probably leaving before they contact you. A refresh with easy contact and fast updates would make a real difference.';plan='Care';}
-      else{title='Time for a Fresh Start';msg='Your website may be doing more harm than good. A new, simple site that’s easy to update would change that quickly.';plan='a new website';}
+      else{title='Time for a Fresh Start';msg='Your website may be costing you more customers than you realise. A simple site that’s easy to update would change that quickly.';plan='a new website';}
       var r=$('#quiz-result');
       r.innerHTML='<div class="qr-score">'+pct+'%</div><h3>'+title+'</h3><p>'+msg+'</p><p>A good fit: <strong style="color:#fff">'+(plan==='a new website'?'a new website':'the '+plan+' plan')+'</strong>.</p><a class="btn btn-gold" href="free-audit.html">Get My Free Website Audit <span class="arr" aria-hidden="true">→</span></a><button type="button" class="again">Retake the Quiz</button>';
       r.hidden=false;qf.hidden=true;r.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});

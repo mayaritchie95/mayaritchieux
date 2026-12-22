@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <meta name="view-transition" content="same-origin">
-<link rel="stylesheet" href="assets/site.css?v=76f11a6d">
+<link rel="stylesheet" href="assets/site.css?v=fcaf48db">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://YOUR-DOMAIN.ca/"}, {"@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://YOUR-DOMAIN.ca/pricing"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Website care plans", "serviceType": "Website design, hosting and maintenance", "provider": {"@id": "https://YOUR-DOMAIN.ca/#business"}, "areaServed": "Canada", "offers": [{"@type": "Offer", "name": "Essentials", "price": "25", "priceCurrency": "CAD", "description": "The budget option: hosting, SSL, backups, updates and monitoring, with unlimited edits within 5 business days, billed yearly at $300."}, {"@type": "Offer", "name": "Care", "price": "300", "priceCurrency": "CAD", "description": "Everything in Essentials plus edits within 1 business day, priority support and branded social media templates."}, {"@type": "Offer", "name": "Growth", "price": "1200", "priceCurrency": "CAD", "description": "Everything in Care plus same-day edits, local SEO, monthly content, review requests and reporting."}]}</script>
 </head>
 <body>
@@ -111,12 +111,8 @@
       <div class="q"><span>More customers from Google?</span>
         <div class="seg" data-q="grow"><button type="button" data-v="no" aria-pressed="true">Not Yet</button><button type="button" data-v="yes" aria-pressed="false">Yes, Please</button></div>
       </div>
-      <div class="billing">
-        <label for="annual" id="annual-l">Pay Yearly</label>
-        <button class="switch" id="annual" role="switch" aria-checked="false" aria-labelledby="annual-l"></button>
-        <span class="save">2 Months Free</span>
-      </div>
     </div>
+    <div class="billing-row"><div class="billing"><span class="bill-opt" id="bill-m">Monthly</span><button class="switch" id="annual" role="switch" aria-checked="false" aria-label="Pay yearly"></button><span class="bill-opt" id="bill-y">Yearly</span><span class="save">2 Months Free</span></div></div>
     <div class="plans">
       <article class="plan" data-plan="essentials">
         <span class="pill">Best Fit for You</span>
@@ -156,7 +152,7 @@
 </section>
 <section class="dark band" id="calc" aria-labelledby="calc-h">
   <div class="wrap">
-    <div class="head"><div><p class="eyebrow">Your Return</p><h2 id="calc-h">What’s One More Customer Worth to You?</h2></div><p class="lede">Drag the sliders to match your business and see what a plan returns.</p></div>
+    <div class="head solo"><div><p class="eyebrow">Your Return</p><h2 id="calc-h">What’s One More Customer Worth to You?</h2></div></div>
     <div class="calc rv">
       <div class="calc-in">
         <div class="presets" role="group" aria-label="Start from an example business">
@@ -220,7 +216,7 @@
 <section class="dark band" id="pfaq" aria-labelledby="pfaq-h">
   <div class="wrap">
     <div class="faq-head"><p class="eyebrow">Pricing Questions</p><h2 id="pfaq-h">Good to Know</h2></div>
-    <div class="faq"><details open><summary>How Much Does a New Website Cost?</summary><p>Choose from three packages: Launch, Signature and Bespoke. Each is priced for your business after a free audit and a short chat. You’ll get one fixed price in writing within 24 hours. Payment is 50% to start and 50% at launch, and payments are non-refundable.</p></details><details><summary>Are Edits Really Unlimited?</summary><p>Yes. Any change to what’s already on your site is included, as often as you need it. Your plan decides how quickly it’s done: within five business days on Essentials, one business day on Care, and the same day on Growth.</p></details><details><summary>What Counts as an Edit?</summary><p>Changes to content that’s already there: hours, text, photos, team bios, prices, banners and promotions. Brand-new pages, new features, a redesign, online booking, a store or a second language are quoted first at a fixed price.</p></details><details><summary>What Happens After the First 12 Months?</summary><p>Your plan continues month to month. You can change plans or cancel whenever you like after that.</p></details><details><summary>Is There a Budget Option?</summary><p>Yes. Essentials is $25 a month, billed yearly at $300. It keeps your site online, secure and backed up, with unlimited edits made within five business days. If you need changes made faster, Care and Growth are there when you’re ready.</p></details></div>
+    <div class="faq"><details open><summary>How Much Does a New Website Cost?</summary><p>Choose from three packages: Launch, Signature and Bespoke. Each is priced for your business after a free audit and a short chat. You’ll get one fixed price in writing within 24 hours. Payment is 50% to start and 50% at launch, and payments are non-refundable.</p></details><details><summary>How Do Payments Work for a New Website?</summary><p>Half is paid when you approve your quote, which reserves your spot, and the other half at launch, before your site goes live. Payments are non-refundable because they cover time reserved and work completed.</p></details><details><summary>Are Edits Really Unlimited?</summary><p>Yes. Any change to what’s already on your site is included, as often as you need it. Your plan decides how quickly it’s done: within five business days on Essentials, one business day on Care, and the same day on Growth.</p></details><details><summary>What Counts as an Edit?</summary><p>Changes to content that’s already there: hours, text, photos, team bios, prices, banners and promotions. Brand-new pages, new features, a redesign, online booking, a store or a second language are quoted first at a fixed price.</p></details><details><summary>Can I Pay Yearly?</summary><p>Yes. Care and Growth come with two months free when you pay yearly. Essentials is our budget option and is always billed yearly at $300.</p></details><details><summary>Is There a Contract for Monthly Plans?</summary><p>Plans run for 12 months from launch, then continue month to month, so you can cancel anytime after your first year.</p></details><details><summary>Can I Switch Plans Later?</summary><p>Yes. If you need changes made faster or want help growing, you can move to Care or Growth whenever you’re ready. Just ask.</p></details><details><summary>Is There a Budget Option?</summary><p>Yes. Essentials is $25 a month, billed yearly at $300. It keeps your site online, secure and backed up, with unlimited edits made within five business days. If you need changes made faster, Care and Growth are there when you’re ready.</p></details></div>
   </div>
 </section>
 <section style="padding-top:0">
@@ -272,8 +268,8 @@
   </div>
   <div class="wrap foot-base"><span>© 2026 Maya Ritchie UX. All prices in CAD, plus HST.</span><a href="#top">Back to Top ↑</a></div>
 </footer>
-<script src="assets/site.js?v=8b32d8ea" defer></script>
+<script src="assets/site.js?v=d3b74d41" defer></script>
 <script src="assets/motion.js?v=d3c52061" defer></script>
-<script type="module" src="assets/scene3d.js?v=1410ebf3"></script>
+<script type="module" src="assets/scene3d.js?v=19286ea9"></script>
 </body>
 </html>
